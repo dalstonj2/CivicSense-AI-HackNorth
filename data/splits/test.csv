@@ -1,0 +1,67 @@
+id,text,department,urgency,language,ward,split,duplicate_group,duplicate_of
+SYN-WATER-01-1,Sewage is entering the drinking water pipeline on Gandhi Road.,water,high,English,Anna Nagar,test,water-01,
+SYN-WATER-01-2,Residents report sewage contamination in the tap water on Gandhi Road.,water,high,English,Anna Nagar,test,water-01,SYN-WATER-01-1
+SYN-WATER-01-3,Residents report that sewage is entering the drinking water pipeline on Gandhi Road.,water,high,English,Anna Nagar,test,water-01,SYN-WATER-01-1
+SYN-WATER-01-4,Please investigate: Residents report sewage contamination in the tap water on Gandhi Road.,water,high,English,Anna Nagar,test,water-01,SYN-WATER-01-1
+SYN-WATER-01-TAMIL,குடிநீர் குழாயில் கழிவுநீர் கலப்பதால் எங்கள் பகுதியில் உள்ளவர்கள் மாசடைந்த தண்ணீரைப் பெறுகின்றனர்.,water,high,Tamil,Anna Nagar,test,water-01,SYN-WATER-01-1
+SYN-WATER-01-HINDI,पीने के पानी की पाइप में सीवेज मिल रहा है और हमारे इलाके के लोगों को दूषित पानी मिल रहा है।,water,high,Hindi,Anna Nagar,test,water-01,SYN-WATER-01-1
+SYN-WATER-01-TELUGU,"తాగునీటి పైపులో మురుగునీరు కలుస్తోంది, మా ప్రాంత ప్రజలకు కలుషితమైన నీరు వస్తోంది.",water,high,Telugu,Anna Nagar,test,water-01,SYN-WATER-01-1
+SYN-WATER-05-1,Please publish a reliable tanker schedule for Mylapore.,water,low,English,Mylapore,test,water-05,
+SYN-WATER-05-2,Residents request a regular water tanker timetable in Mylapore.,water,low,English,Mylapore,test,water-05,SYN-WATER-05-1
+SYN-WATER-05-3,Residents report that please publish a reliable tanker schedule for Mylapore.,water,low,English,Mylapore,test,water-05,SYN-WATER-05-1
+SYN-WATER-05-4,Please investigate: Residents request a regular water tanker timetable in Mylapore.,water,low,English,Mylapore,test,water-05,SYN-WATER-05-1
+SYN-ROADS-01-1,A deep unmarked pit is open on the footpath at Gandhi Road.,roads,high,English,Anna Nagar,test,roads-01,
+SYN-ROADS-01-2,Pedestrians face an uncovered excavation on Gandhi Road.,roads,high,English,Anna Nagar,test,roads-01,SYN-ROADS-01-1
+SYN-ROADS-01-3,Residents report that a deep unmarked pit is open on the footpath at Gandhi Road.,roads,high,English,Anna Nagar,test,roads-01,SYN-ROADS-01-1
+SYN-ROADS-01-4,Please investigate: Pedestrians face an uncovered excavation on Gandhi Road.,roads,high,English,Anna Nagar,test,roads-01,SYN-ROADS-01-1
+SYN-ROADS-01-TAMIL,எங்கள் தெருவின் நடைபாதையில் ஆழமான திறந்த குழி உள்ளது; பாதசாரிகளுக்கு ஆபத்து.,roads,high,Tamil,Anna Nagar,test,roads-01,SYN-ROADS-01-1
+SYN-ROADS-01-HINDI,"हमारी गली के फुटपाथ पर एक गहरा खुला गड्ढा है, जिससे पैदल चलने वालों को खतरा है।",roads,high,Hindi,Anna Nagar,test,roads-01,SYN-ROADS-01-1
+SYN-ROADS-01-TELUGU,"మా వీధి ఫుట్‌పాత్‌పై లోతైన తెరిచిన గుంత ఉంది, పాదచారులకు ప్రమాదం.",roads,high,Telugu,Anna Nagar,test,roads-01,SYN-ROADS-01-1
+SYN-ROADS-06-1,Residents request a speed breaker near the T. Nagar school gate.,roads,low,English,T. Nagar,test,roads-06,
+SYN-ROADS-06-2,Please install a traffic-calming hump at the school entrance in T. Nagar.,roads,low,English,T. Nagar,test,roads-06,SYN-ROADS-06-1
+SYN-ROADS-06-3,Residents report that residents request a speed breaker near the T. Nagar school gate.,roads,low,English,T. Nagar,test,roads-06,SYN-ROADS-06-1
+SYN-ROADS-06-4,Please investigate: Please install a traffic-calming hump at the school entrance in T. Nagar.,roads,low,English,T. Nagar,test,roads-06,SYN-ROADS-06-1
+SYN-ELECTRICITY-01-1,A low-hanging live wire is sparking beside Gandhi Road.,electricity,high,English,Anna Nagar,test,electricity-01,
+SYN-ELECTRICITY-01-2,Residents saw an exposed electrical cable spark at head height on Gandhi Road.,electricity,high,English,Anna Nagar,test,electricity-01,SYN-ELECTRICITY-01-1
+SYN-ELECTRICITY-01-3,Residents report that a low-hanging live wire is sparking beside Gandhi Road.,electricity,high,English,Anna Nagar,test,electricity-01,SYN-ELECTRICITY-01-1
+SYN-ELECTRICITY-01-4,Please investigate: Residents saw an exposed electrical cable spark at head height on Gandhi Road.,electricity,high,English,Anna Nagar,test,electricity-01,SYN-ELECTRICITY-01-1
+SYN-ELECTRICITY-01-TAMIL,எங்கள் தெருவில் தாழ்வாக தொங்கும் மின்கம்பி தீப்பொறி விடுகிறது.,electricity,high,Tamil,Anna Nagar,test,electricity-01,SYN-ELECTRICITY-01-1
+SYN-ELECTRICITY-01-HINDI,हमारी सड़क पर नीचे लटकता बिजली का तार चिंगारी छोड़ रहा है।,electricity,high,Hindi,Anna Nagar,test,electricity-01,SYN-ELECTRICITY-01-1
+SYN-ELECTRICITY-01-TELUGU,మా వీధిలో తక్కువ ఎత్తులో వేలాడుతున్న విద్యుత్ తీగ నిప్పురవ్వలు వెదజల్లుతోంది.,electricity,high,Telugu,Anna Nagar,test,electricity-01,SYN-ELECTRICITY-01-1
+SYN-ELECTRICITY-05-1,Please add a street lamp at the dark corner of Bharathi Street.,electricity,low,English,Mylapore,test,electricity-05,
+SYN-ELECTRICITY-05-2,Residents request a new light at the unlit corner on Bharathi Street.,electricity,low,English,Mylapore,test,electricity-05,SYN-ELECTRICITY-05-1
+SYN-ELECTRICITY-05-3,Residents report that please add a street lamp at the dark corner of Bharathi Street.,electricity,low,English,Mylapore,test,electricity-05,SYN-ELECTRICITY-05-1
+SYN-ELECTRICITY-05-4,Please investigate: Residents request a new light at the unlit corner on Bharathi Street.,electricity,low,English,Mylapore,test,electricity-05,SYN-ELECTRICITY-05-1
+SYN-SANITATION-01-1,Household garbage has not been collected on Gandhi Road for 2 days.,sanitation,high,English,Anna Nagar,test,sanitation-01,
+SYN-SANITATION-01-2,Waste bins on Gandhi Road have overflowed after 2 days without collection.,sanitation,high,English,Anna Nagar,test,sanitation-01,SYN-SANITATION-01-1
+SYN-SANITATION-01-3,Residents report that household garbage has not been collected on Gandhi Road for 2 days.,sanitation,high,English,Anna Nagar,test,sanitation-01,SYN-SANITATION-01-1
+SYN-SANITATION-01-4,Please investigate: Waste bins on Gandhi Road have overflowed after 2 days without collection.,sanitation,high,English,Anna Nagar,test,sanitation-01,SYN-SANITATION-01-1
+SYN-SANITATION-01-TAMIL,எங்கள் தெருவில் பல நாட்களாக வீட்டு குப்பை சேகரிக்கப்படவில்லை; குப்பைத்தொட்டிகள் நிரம்பி வழிகின்றன.,sanitation,high,Tamil,Anna Nagar,test,sanitation-01,SYN-SANITATION-01-1
+SYN-SANITATION-01-HINDI,हमारी गली में कई दिनों से घरेलू कचरा नहीं उठाया गया है और कूड़ेदान भरकर बाहर फैल रहे हैं।,sanitation,high,Hindi,Anna Nagar,test,sanitation-01,SYN-SANITATION-01-1
+SYN-SANITATION-01-TELUGU,"మా వీధిలో చాలా రోజులుగా ఇంటి చెత్త సేకరించలేదు, చెత్తబుట్టలు నిండిపోయి బయటకు పొంగుతున్నాయి.",sanitation,high,Telugu,Anna Nagar,test,sanitation-01,SYN-SANITATION-01-1
+SYN-SANITATION-02-1,A blocked drain is spilling wastewater across Bharathi Street.,sanitation,high,English,Mylapore,test,sanitation-02,
+SYN-SANITATION-02-2,Sewage is overflowing from the clogged roadside drain on Bharathi Street.,sanitation,high,English,Mylapore,test,sanitation-02,SYN-SANITATION-02-1
+SYN-SANITATION-02-3,Residents report that a blocked drain is spilling wastewater across Bharathi Street.,sanitation,high,English,Mylapore,test,sanitation-02,SYN-SANITATION-02-1
+SYN-SANITATION-02-4,Please investigate: Sewage is overflowing from the clogged roadside drain on Bharathi Street.,sanitation,high,English,Mylapore,test,sanitation-02,SYN-SANITATION-02-1
+SYN-HEALTH-01-1,The primary health centre in Anna Nagar has no doctor on night duty.,health,high,English,Anna Nagar,test,health-01,
+SYN-HEALTH-01-2,Patients at the Anna Nagar clinic cannot see a doctor after evening hours.,health,high,English,Anna Nagar,test,health-01,SYN-HEALTH-01-1
+SYN-HEALTH-01-3,Residents report that the primary health centre in Anna Nagar has no doctor on night duty.,health,high,English,Anna Nagar,test,health-01,SYN-HEALTH-01-1
+SYN-HEALTH-01-4,Please investigate: Patients at the Anna Nagar clinic cannot see a doctor after evening hours.,health,high,English,Anna Nagar,test,health-01,SYN-HEALTH-01-1
+SYN-HEALTH-01-TAMIL,எங்கள் பகுதி ஆரம்ப சுகாதார நிலையத்தில் இரவு பணிக்கு மருத்துவர் இல்லை.,health,high,Tamil,Anna Nagar,test,health-01,SYN-HEALTH-01-1
+SYN-HEALTH-01-HINDI,हमारे इलाके के प्राथमिक स्वास्थ्य केंद्र में रात की ड्यूटी के लिए डॉक्टर नहीं है।,health,high,Hindi,Anna Nagar,test,health-01,SYN-HEALTH-01-1
+SYN-HEALTH-01-TELUGU,మా ప్రాంతంలోని ప్రాథమిక ఆరోగ్య కేంద్రంలో రాత్రి డ్యూటీకి డాక్టర్ లేరు.,health,high,Telugu,Anna Nagar,test,health-01,SYN-HEALTH-01-1
+SYN-HEALTH-02-1,The Mylapore health post has run out of blood pressure medicine.,health,medium,English,Mylapore,test,health-02,
+SYN-HEALTH-02-2,Blood pressure tablets are unavailable at the Mylapore clinic.,health,medium,English,Mylapore,test,health-02,SYN-HEALTH-02-1
+SYN-HEALTH-02-3,Residents report that the Mylapore health post has run out of blood pressure medicine.,health,medium,English,Mylapore,test,health-02,SYN-HEALTH-02-1
+SYN-HEALTH-02-4,Please investigate: Blood pressure tablets are unavailable at the Mylapore clinic.,health,medium,English,Mylapore,test,health-02,SYN-HEALTH-02-1
+SYN-POLICE-01-1,Illegal parking blocks the ambulance entrance at the Anna Nagar clinic.,police,high,English,Anna Nagar,test,police-01,
+SYN-POLICE-01-2,Vehicles parked illegally obstruct emergency access to the Anna Nagar health centre.,police,high,English,Anna Nagar,test,police-01,SYN-POLICE-01-1
+SYN-POLICE-01-3,Residents report that illegal parking blocks the ambulance entrance at the Anna Nagar clinic.,police,high,English,Anna Nagar,test,police-01,SYN-POLICE-01-1
+SYN-POLICE-01-4,Please investigate: Vehicles parked illegally obstruct emergency access to the Anna Nagar health centre.,police,high,English,Anna Nagar,test,police-01,SYN-POLICE-01-1
+SYN-POLICE-01-TAMIL,சட்டவிரோதமாக நிறுத்தப்பட்ட வாகனங்கள் மருத்துவமனை ஆம்புலன்ஸ் நுழைவாயிலைத் தடுக்கின்றன.,police,high,Tamil,Anna Nagar,test,police-01,SYN-POLICE-01-1
+SYN-POLICE-01-HINDI,अवैध रूप से खड़े वाहन अस्पताल के एम्बुलेंस प्रवेश द्वार को रोक रहे हैं।,police,high,Hindi,Anna Nagar,test,police-01,SYN-POLICE-01-1
+SYN-POLICE-01-TELUGU,అక్రమంగా నిలిపిన వాహనాలు ఆసుపత్రి అంబులెన్స్ ప్రవేశ ద్వారాన్ని అడ్డుకుంటున్నాయి.,police,high,Telugu,Anna Nagar,test,police-01,SYN-POLICE-01-1
+SYN-POLICE-02-1,Motorcycles race noisily along Bharathi Street late at night.,police,medium,English,Mylapore,test,police-02,
+SYN-POLICE-02-2,Residents report dangerous late-night racing on Bharathi Street.,police,medium,English,Mylapore,test,police-02,SYN-POLICE-02-1
+SYN-POLICE-02-3,Residents report that motorcycles race noisily along Bharathi Street late at night.,police,medium,English,Mylapore,test,police-02,SYN-POLICE-02-1
+SYN-POLICE-02-4,Please investigate: Residents report dangerous late-night racing on Bharathi Street.,police,medium,English,Mylapore,test,police-02,SYN-POLICE-02-1

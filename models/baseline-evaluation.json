@@ -1,0 +1,254 @@
+{
+  "total": 48,
+  "multilingual_total": 18,
+  "multilingual_department_accuracy": 0.4444444444444444,
+  "multilingual_urgency_accuracy": 0.6111111111111112,
+  "department_accuracy": 0.7916666666666666,
+  "department_precision_macro": 0.8313492063492064,
+  "department_recall_macro": 0.7916666666666666,
+  "department_f1_macro": 0.7938311688311687,
+  "urgency_accuracy": 0.6666666666666666,
+  "urgency_precision_macro": 0.7492753623188406,
+  "urgency_recall_macro": 0.7619047619047619,
+  "urgency_f1_macro": 0.6773284230148446,
+  "department_rows": [
+    {
+      "department": "water",
+      "total": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "department": "roads",
+      "total": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "department": "electricity",
+      "total": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "department": "sanitation",
+      "total": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "department": "health",
+      "total": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "department": "police",
+      "total": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    }
+  ],
+  "failures": [
+    {
+      "id": "SYN-WATER-01-2",
+      "text": "Residents report sewage contamination in the tap water on Gandhi Road.",
+      "expected_department": "water",
+      "predicted_department": "water",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-WATER-01-4",
+      "text": "Please investigate: Residents report sewage contamination in the tap water on Gandhi Road.",
+      "expected_department": "water",
+      "predicted_department": "water",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-WATER-05-1",
+      "text": "Please publish a reliable tanker schedule for Mylapore.",
+      "expected_department": "water",
+      "predicted_department": "health",
+      "expected_urgency": "low",
+      "predicted_urgency": "low"
+    },
+    {
+      "id": "SYN-WATER-05-3",
+      "text": "Residents report that please publish a reliable tanker schedule for Mylapore.",
+      "expected_department": "water",
+      "predicted_department": "health",
+      "expected_urgency": "low",
+      "predicted_urgency": "low"
+    },
+    {
+      "id": "SYN-ROADS-01-1",
+      "text": "A deep unmarked pit is open on the footpath at Gandhi Road.",
+      "expected_department": "roads",
+      "predicted_department": "roads",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-ROADS-01-2",
+      "text": "Pedestrians face an uncovered excavation on Gandhi Road.",
+      "expected_department": "roads",
+      "predicted_department": "roads",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-ROADS-01-3",
+      "text": "Residents report that a deep unmarked pit is open on the footpath at Gandhi Road.",
+      "expected_department": "roads",
+      "predicted_department": "roads",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-ROADS-01-4",
+      "text": "Please investigate: Pedestrians face an uncovered excavation on Gandhi Road.",
+      "expected_department": "roads",
+      "predicted_department": "roads",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-ROADS-06-1",
+      "text": "Residents request a speed breaker near the T. Nagar school gate.",
+      "expected_department": "roads",
+      "predicted_department": "police",
+      "expected_urgency": "low",
+      "predicted_urgency": "low"
+    },
+    {
+      "id": "SYN-ROADS-06-3",
+      "text": "Residents report that residents request a speed breaker near the T. Nagar school gate.",
+      "expected_department": "roads",
+      "predicted_department": "police",
+      "expected_urgency": "low",
+      "predicted_urgency": "low"
+    },
+    {
+      "id": "SYN-ELECTRICITY-01-1",
+      "text": "A low-hanging live wire is sparking beside Gandhi Road.",
+      "expected_department": "electricity",
+      "predicted_department": "electricity",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-ELECTRICITY-01-3",
+      "text": "Residents report that a low-hanging live wire is sparking beside Gandhi Road.",
+      "expected_department": "electricity",
+      "predicted_department": "electricity",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-ELECTRICITY-05-1",
+      "text": "Please add a street lamp at the dark corner of Bharathi Street.",
+      "expected_department": "electricity",
+      "predicted_department": "electricity",
+      "expected_urgency": "low",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-ELECTRICITY-05-2",
+      "text": "Residents request a new light at the unlit corner on Bharathi Street.",
+      "expected_department": "electricity",
+      "predicted_department": "roads",
+      "expected_urgency": "low",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-ELECTRICITY-05-3",
+      "text": "Residents report that please add a street lamp at the dark corner of Bharathi Street.",
+      "expected_department": "electricity",
+      "predicted_department": "electricity",
+      "expected_urgency": "low",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-ELECTRICITY-05-4",
+      "text": "Please investigate: Residents request a new light at the unlit corner on Bharathi Street.",
+      "expected_department": "electricity",
+      "predicted_department": "roads",
+      "expected_urgency": "low",
+      "predicted_urgency": "low"
+    },
+    {
+      "id": "SYN-SANITATION-02-1",
+      "text": "A blocked drain is spilling wastewater across Bharathi Street.",
+      "expected_department": "sanitation",
+      "predicted_department": "sanitation",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-SANITATION-02-2",
+      "text": "Sewage is overflowing from the clogged roadside drain on Bharathi Street.",
+      "expected_department": "sanitation",
+      "predicted_department": "sanitation",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-SANITATION-02-3",
+      "text": "Residents report that a blocked drain is spilling wastewater across Bharathi Street.",
+      "expected_department": "sanitation",
+      "predicted_department": "sanitation",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-SANITATION-02-4",
+      "text": "Please investigate: Sewage is overflowing from the clogged roadside drain on Bharathi Street.",
+      "expected_department": "sanitation",
+      "predicted_department": "sanitation",
+      "expected_urgency": "high",
+      "predicted_urgency": "medium"
+    },
+    {
+      "id": "SYN-HEALTH-01-3",
+      "text": "Residents report that the primary health centre in Anna Nagar has no doctor on night duty.",
+      "expected_department": "health",
+      "predicted_department": "health",
+      "expected_urgency": "high",
+      "predicted_urgency": "low"
+    },
+    {
+      "id": "SYN-POLICE-01-1",
+      "text": "Illegal parking blocks the ambulance entrance at the Anna Nagar clinic.",
+      "expected_department": "police",
+      "predicted_department": "health",
+      "expected_urgency": "high",
+      "predicted_urgency": "high"
+    },
+    {
+      "id": "SYN-POLICE-01-2",
+      "text": "Vehicles parked illegally obstruct emergency access to the Anna Nagar health centre.",
+      "expected_department": "police",
+      "predicted_department": "health",
+      "expected_urgency": "high",
+      "predicted_urgency": "high"
+    },
+    {
+      "id": "SYN-POLICE-01-3",
+      "text": "Residents report that illegal parking blocks the ambulance entrance at the Anna Nagar clinic.",
+      "expected_department": "police",
+      "predicted_department": "health",
+      "expected_urgency": "high",
+      "predicted_urgency": "high"
+    },
+    {
+      "id": "SYN-POLICE-01-4",
+      "text": "Please investigate: Vehicles parked illegally obstruct emergency access to the Anna Nagar health centre.",
+      "expected_department": "police",
+      "predicted_department": "health",
+      "expected_urgency": "high",
+      "predicted_urgency": "high"
+    }
+  ]
+}

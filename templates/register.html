@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Petition register · CivicSense AI{% endblock %}
+{% block content %}
+<section class="page-heading"><div><p class="eyebrow">Register · routed petitions</p><h1>Petition register</h1></div></section>
+<section class="metrics" id="dashboard-metrics"></section>
+<section class="card" style="margin-top:12px"><canvas id="department-chart" height="90"></canvas></section>
+<section class="card">
+  <div class="table-tools">
+    <input id="register-search" type="search" placeholder="Search petition text or reference">
+    <select id="register-department">
+      <option value="all">All departments</option>
+      <option value="water">Water</option><option value="roads">Roads</option>
+      <option value="electricity">Electricity</option><option value="sanitation">Sanitation</option>
+      <option value="health">Health</option><option value="police">Police</option><option value="other">Other</option>
+    </select>
+  </div>
+  <div class="table-wrap"><table><thead><tr><th>Reference</th><th>Petition</th><th>Department</th><th>Urgency</th><th>Status</th></tr></thead><tbody id="petition-rows"></tbody></table></div>
+</section>
+<dialog id="petition-detail"><button id="detail-close" type="button">Close</button><div id="detail-content"></div></dialog>
+{% endblock %}

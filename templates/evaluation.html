@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Evaluation · CivicSense AI{% endblock %}
+{% block content %}
+<section class="page-heading">
+  <div><p class="eyebrow">Held-out test split</p><h1>Evaluation</h1></div>
+  <button id="run-evaluation" class="primary" type="button">Run evaluation</button>
+</section>
+<section id="evaluation-empty" class="card empty">Run an evaluation to measure the engine.</section>
+<section id="evaluation-result" hidden>
+  <div class="metrics" id="metrics"></div>
+  <p class="model-note" id="model-note"></p>
+  <div class="evaluation-grid">
+    <section class="card"><p class="eyebrow">Department accuracy</p><div id="department-accuracy"></div></section>
+    <section class="card"><p class="eyebrow">Failures</p><div id="failure-list"></div></section>
+  </div>
+</section>
+{% endblock %}

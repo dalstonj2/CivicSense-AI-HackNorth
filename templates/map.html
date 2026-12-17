@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Complaint hotspots · CivicSense AI{% endblock %}
+{% block content %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<section class="page-heading"><div><p class="eyebrow">Hotspots · Chennai area</p><h1>Complaint hotspots</h1></div></section>
+<div class="map-grid">
+  <section class="card" style="height:460px"><div id="leaflet-map" style="height:100%;border-radius:8px"></div></section>
+  <section class="card ward-grid" id="ward-grid"></section>
+  <section class="card"><p class="eyebrow">Ward density</p><div id="ward-density"></div></section>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+{% endblock %}

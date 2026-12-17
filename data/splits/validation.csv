@@ -1,0 +1,67 @@
+id,text,department,urgency,language,ward,split,duplicate_group,duplicate_of
+SYN-WATER-02-1,No piped water has reached Mylapore for 3 days.,water,high,English,Mylapore,validation,water-02,
+SYN-WATER-02-2,Families in Mylapore have gone 3 days without water supply.,water,high,English,Mylapore,validation,water-02,SYN-WATER-02-1
+SYN-WATER-02-3,Residents report that no piped water has reached Mylapore for 3 days.,water,high,English,Mylapore,validation,water-02,SYN-WATER-02-1
+SYN-WATER-02-4,Please investigate: Families in Mylapore have gone 3 days without water supply.,water,high,English,Mylapore,validation,water-02,SYN-WATER-02-1
+SYN-WATER-02-TAMIL,எங்கள் பகுதியில் பல நாட்களாக குழாய் மூலம் குடிநீர் வரவில்லை.,water,high,Tamil,Mylapore,validation,water-02,SYN-WATER-02-1
+SYN-WATER-02-HINDI,हमारे इलाके में कई दिनों से पाइप से पानी की आपूर्ति नहीं हुई है।,water,high,Hindi,Mylapore,validation,water-02,SYN-WATER-02-1
+SYN-WATER-02-TELUGU,మా ప్రాంతానికి చాలా రోజులుగా పైపుల ద్వారా తాగునీరు రావడం లేదు.,water,high,Telugu,Mylapore,validation,water-02,SYN-WATER-02-1
+SYN-WATER-03-1,A burst main is flooding homes along Nehru Lane.,water,high,English,Velachery,validation,water-03,
+SYN-WATER-03-2,Water from a broken supply pipe is flooding houses on Nehru Lane.,water,high,English,Velachery,validation,water-03,SYN-WATER-03-1
+SYN-WATER-03-3,Residents report that a burst main is flooding homes along Nehru Lane.,water,high,English,Velachery,validation,water-03,SYN-WATER-03-1
+SYN-WATER-03-4,Please investigate: Water from a broken supply pipe is flooding houses on Nehru Lane.,water,high,English,Velachery,validation,water-03,SYN-WATER-03-1
+SYN-ROADS-02-1,Large potholes on Bharathi Street are causing two-wheelers to skid.,roads,high,English,Mylapore,validation,roads-02,
+SYN-ROADS-02-2,The damaged surface on Bharathi Street has led to repeated vehicle skids.,roads,high,English,Mylapore,validation,roads-02,SYN-ROADS-02-1
+SYN-ROADS-02-3,Residents report that large potholes on Bharathi Street are causing two-wheelers to skid.,roads,high,English,Mylapore,validation,roads-02,SYN-ROADS-02-1
+SYN-ROADS-02-4,Please investigate: The damaged surface on Bharathi Street has led to repeated vehicle skids.,roads,high,English,Mylapore,validation,roads-02,SYN-ROADS-02-1
+SYN-ROADS-02-TAMIL,எங்கள் தெருவில் பெரிய சாலைப் பள்ளங்களால் இருசக்கர வாகனங்கள் சறுக்குகின்றன.,roads,high,Tamil,Mylapore,validation,roads-02,SYN-ROADS-02-1
+SYN-ROADS-02-HINDI,हमारी सड़क के बड़े गड्ढों के कारण दोपहिया वाहन फिसल रहे हैं।,roads,high,Hindi,Mylapore,validation,roads-02,SYN-ROADS-02-1
+SYN-ROADS-02-TELUGU,మా వీధిలో పెద్ద రోడ్డు గుంతల వల్ల ద్విచక్ర వాహనాలు జారిపోతున్నాయి.,roads,high,Telugu,Mylapore,validation,roads-02,SYN-ROADS-02-1
+SYN-ROADS-03-1,The footpath near Velachery bus stop is blocked by construction debris.,roads,medium,English,Velachery,validation,roads-03,
+SYN-ROADS-03-2,Pedestrians cannot pass the obstructed walkway at Velachery bus stop.,roads,medium,English,Velachery,validation,roads-03,SYN-ROADS-03-1
+SYN-ROADS-03-3,Residents report that the footpath near Velachery bus stop is blocked by construction debris.,roads,medium,English,Velachery,validation,roads-03,SYN-ROADS-03-1
+SYN-ROADS-03-4,Please investigate: Pedestrians cannot pass the obstructed walkway at Velachery bus stop.,roads,medium,English,Velachery,validation,roads-03,SYN-ROADS-03-1
+SYN-ELECTRICITY-02-1,Power has been cut in Mylapore for 3 days.,electricity,high,English,Mylapore,validation,electricity-02,
+SYN-ELECTRICITY-02-2,Households in Mylapore have had no electricity for 3 days.,electricity,high,English,Mylapore,validation,electricity-02,SYN-ELECTRICITY-02-1
+SYN-ELECTRICITY-02-3,Residents report that power has been cut in Mylapore for 3 days.,electricity,high,English,Mylapore,validation,electricity-02,SYN-ELECTRICITY-02-1
+SYN-ELECTRICITY-02-4,Please investigate: Households in Mylapore have had no electricity for 3 days.,electricity,high,English,Mylapore,validation,electricity-02,SYN-ELECTRICITY-02-1
+SYN-ELECTRICITY-02-TAMIL,எங்கள் பகுதியில் பல நாட்களாக மின்சாரம் இல்லை.,electricity,high,Tamil,Mylapore,validation,electricity-02,SYN-ELECTRICITY-02-1
+SYN-ELECTRICITY-02-HINDI,हमारे इलाके में कई दिनों से बिजली नहीं है।,electricity,high,Hindi,Mylapore,validation,electricity-02,SYN-ELECTRICITY-02-1
+SYN-ELECTRICITY-02-TELUGU,మా ప్రాంతంలో చాలా రోజులుగా విద్యుత్ సరఫరా లేదు.,electricity,high,Telugu,Mylapore,validation,electricity-02,SYN-ELECTRICITY-02-1
+SYN-ELECTRICITY-03-1,The street lights on Nehru Lane have been out for a week.,electricity,medium,English,Velachery,validation,electricity-03,
+SYN-ELECTRICITY-03-2,Street lamps along Nehru Lane are not working after dark.,electricity,medium,English,Velachery,validation,electricity-03,SYN-ELECTRICITY-03-1
+SYN-ELECTRICITY-03-3,Residents report that the street lights on Nehru Lane have been out for a week.,electricity,medium,English,Velachery,validation,electricity-03,SYN-ELECTRICITY-03-1
+SYN-ELECTRICITY-03-4,Please investigate: Street lamps along Nehru Lane are not working after dark.,electricity,medium,English,Velachery,validation,electricity-03,SYN-ELECTRICITY-03-1
+SYN-SANITATION-03-1,The public toilet in T. Nagar market has been locked for a week.,sanitation,medium,English,T. Nagar,validation,sanitation-03,
+SYN-SANITATION-03-2,Visitors cannot use the closed public restroom at T. Nagar market.,sanitation,medium,English,T. Nagar,validation,sanitation-03,SYN-SANITATION-03-1
+SYN-SANITATION-03-3,Residents report that the public toilet in T. Nagar market has been locked for a week.,sanitation,medium,English,T. Nagar,validation,sanitation-03,SYN-SANITATION-03-1
+SYN-SANITATION-03-4,Please investigate: Visitors cannot use the closed public restroom at T. Nagar market.,sanitation,medium,English,T. Nagar,validation,sanitation-03,SYN-SANITATION-03-1
+SYN-SANITATION-03-TAMIL,எங்கள் பகுதியில் உள்ள பொதுக் கழிப்பறை ஒரு வாரமாக பூட்டப்பட்டுள்ளது.,sanitation,medium,Tamil,T. Nagar,validation,sanitation-03,SYN-SANITATION-03-1
+SYN-SANITATION-03-HINDI,हमारे इलाके का सार्वजनिक शौचालय एक सप्ताह से बंद है।,sanitation,medium,Hindi,T. Nagar,validation,sanitation-03,SYN-SANITATION-03-1
+SYN-SANITATION-03-TELUGU,మా ప్రాంతంలోని ప్రజా మరుగుదొడ్డి ఒక వారం నుంచి మూసి ఉంది.,sanitation,medium,Telugu,T. Nagar,validation,sanitation-03,SYN-SANITATION-03-1
+SYN-SANITATION-05-1,Please publish a fixed waste collection time for Mylapore.,sanitation,low,English,Mylapore,validation,sanitation-05,
+SYN-SANITATION-05-2,Residents ask for a predictable garbage pickup schedule in Mylapore.,sanitation,low,English,Mylapore,validation,sanitation-05,SYN-SANITATION-05-1
+SYN-SANITATION-05-3,Residents report that please publish a fixed waste collection time for Mylapore.,sanitation,low,English,Mylapore,validation,sanitation-05,SYN-SANITATION-05-1
+SYN-SANITATION-05-4,Please investigate: Residents ask for a predictable garbage pickup schedule in Mylapore.,sanitation,low,English,Mylapore,validation,sanitation-05,SYN-SANITATION-05-1
+SYN-HEALTH-03-1,Several dengue cases have been reported near Lake View Road this week.,health,high,English,T. Nagar,validation,health-03,
+SYN-HEALTH-03-2,Residents on Lake View Road report a cluster of suspected dengue infections.,health,high,English,T. Nagar,validation,health-03,SYN-HEALTH-03-1
+SYN-HEALTH-03-3,Residents report that several dengue cases have been reported near Lake View Road this week.,health,high,English,T. Nagar,validation,health-03,SYN-HEALTH-03-1
+SYN-HEALTH-03-4,Please investigate: Residents on Lake View Road report a cluster of suspected dengue infections.,health,high,English,T. Nagar,validation,health-03,SYN-HEALTH-03-1
+SYN-HEALTH-03-TAMIL,இந்த வாரம் எங்கள் தெருவுக்கு அருகில் பலருக்கு டெங்கு அறிகுறிகள் ஏற்பட்டுள்ளன.,health,high,Tamil,T. Nagar,validation,health-03,SYN-HEALTH-03-1
+SYN-HEALTH-03-HINDI,इस सप्ताह हमारी गली के पास कई लोगों में डेंगू के लक्षण दिखे हैं।,health,high,Hindi,T. Nagar,validation,health-03,SYN-HEALTH-03-1
+SYN-HEALTH-03-TELUGU,ఈ వారం మా వీధి దగ్గర చాలా మందిలో డెంగ్యూ లక్షణాలు కనిపించాయి.,health,high,Telugu,T. Nagar,validation,health-03,SYN-HEALTH-03-1
+SYN-HEALTH-05-1,Please arrange a weekly health screening camp in Mylapore.,health,low,English,Mylapore,validation,health-05,
+SYN-HEALTH-05-2,Elderly residents request a regular check-up camp in Mylapore.,health,low,English,Mylapore,validation,health-05,SYN-HEALTH-05-1
+SYN-HEALTH-05-3,Residents report that please arrange a weekly health screening camp in Mylapore.,health,low,English,Mylapore,validation,health-05,SYN-HEALTH-05-1
+SYN-HEALTH-05-4,Please investigate: Elderly residents request a regular check-up camp in Mylapore.,health,low,English,Mylapore,validation,health-05,SYN-HEALTH-05-1
+SYN-POLICE-03-1,A repeat theft has been reported near T. Nagar bus stand.,police,high,English,T. Nagar,validation,police-03,
+SYN-POLICE-03-2,Residents near the T. Nagar bus terminal report several recent thefts.,police,high,English,T. Nagar,validation,police-03,SYN-POLICE-03-1
+SYN-POLICE-03-3,Residents report that a repeat theft has been reported near T. Nagar bus stand.,police,high,English,T. Nagar,validation,police-03,SYN-POLICE-03-1
+SYN-POLICE-03-4,Please investigate: Residents near the T. Nagar bus terminal report several recent thefts.,police,high,English,T. Nagar,validation,police-03,SYN-POLICE-03-1
+SYN-POLICE-03-TAMIL,எங்கள் பகுதியில் சமீபத்தில் மீண்டும் மீண்டும் திருட்டுகள் நடந்துள்ளன.,police,high,Tamil,T. Nagar,validation,police-03,SYN-POLICE-03-1
+SYN-POLICE-03-HINDI,हमारे इलाके में हाल ही में बार-बार चोरी की घटनाएं हुई हैं।,police,high,Hindi,T. Nagar,validation,police-03,SYN-POLICE-03-1
+SYN-POLICE-03-TELUGU,మా ప్రాంతంలో ఇటీవల మళ్లీ మళ్లీ దొంగతనాలు జరిగాయి.,police,high,Telugu,T. Nagar,validation,police-03,SYN-POLICE-03-1
+SYN-POLICE-04-1,Please arrange traffic officers near Adyar school at dismissal time.,police,low,English,Adyar,validation,police-04,
+SYN-POLICE-04-2,Parents request traffic management outside the Adyar school gate.,police,low,English,Adyar,validation,police-04,SYN-POLICE-04-1
+SYN-POLICE-04-3,Residents report that please arrange traffic officers near Adyar school at dismissal time.,police,low,English,Adyar,validation,police-04,SYN-POLICE-04-1
+SYN-POLICE-04-4,Please investigate: Parents request traffic management outside the Adyar school gate.,police,low,English,Adyar,validation,police-04,SYN-POLICE-04-1

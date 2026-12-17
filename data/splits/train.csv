@@ -1,0 +1,265 @@
+id,text,department,urgency,language,ward,split,duplicate_group,duplicate_of
+SYN-WATER-04-1,The community borewell pump in Adyar has stopped working.,water,medium,English,Adyar,train,water-04,
+SYN-WATER-04-2,Residents cannot use the Adyar borewell because its motor is broken.,water,medium,English,Adyar,train,water-04,SYN-WATER-04-1
+SYN-WATER-04-3,Residents report that the community borewell pump in Adyar has stopped working.,water,medium,English,Adyar,train,water-04,SYN-WATER-04-1
+SYN-WATER-04-4,Please investigate: Residents cannot use the Adyar borewell because its motor is broken.,water,medium,English,Adyar,train,water-04,SYN-WATER-04-1
+SYN-WATER-06-1,Tap pressure is too low to reach upper floors on Lake View Road.,water,medium,English,T. Nagar,train,water-06,
+SYN-WATER-06-2,Water reaches only the ground floor of buildings on Lake View Road.,water,medium,English,T. Nagar,train,water-06,SYN-WATER-06-1
+SYN-WATER-06-3,Residents report that tap pressure is too low to reach upper floors on Lake View Road.,water,medium,English,T. Nagar,train,water-06,SYN-WATER-06-1
+SYN-WATER-06-4,Please investigate: Water reaches only the ground floor of buildings on Lake View Road.,water,medium,English,T. Nagar,train,water-06,SYN-WATER-06-1
+SYN-WATER-07-1,Brown water with a chemical smell is coming from taps on Gandhi Road.,water,high,English,Anna Nagar,train,water-07,
+SYN-WATER-07-2,"Discoloured, foul-smelling water is being supplied on Gandhi Road.",water,high,English,Anna Nagar,train,water-07,SYN-WATER-07-1
+SYN-WATER-07-3,Residents report that brown water with a chemical smell is coming from taps on Gandhi Road.,water,high,English,Anna Nagar,train,water-07,SYN-WATER-07-1
+SYN-WATER-07-4,"Please investigate: Discoloured, foul-smelling water is being supplied on Gandhi Road.",water,high,English,Anna Nagar,train,water-07,SYN-WATER-07-1
+SYN-WATER-08-1,The water tanker has skipped Egmore for 4 days during the dry spell.,water,high,English,Egmore,train,water-08,
+SYN-WATER-08-2,Families in Egmore have missed their scheduled tanker deliveries for 4 days.,water,high,English,Egmore,train,water-08,SYN-WATER-08-1
+SYN-WATER-08-3,Residents report that the water tanker has skipped Egmore for 4 days during the dry spell.,water,high,English,Egmore,train,water-08,SYN-WATER-08-1
+SYN-WATER-08-4,Please investigate: Families in Egmore have missed their scheduled tanker deliveries for 4 days.,water,high,English,Egmore,train,water-08,SYN-WATER-08-1
+SYN-WATER-09-1,The public water tap near Velachery market has been broken for a week.,water,medium,English,Velachery,train,water-09,
+SYN-WATER-09-2,A damaged community tap near Velachery market has no usable water.,water,medium,English,Velachery,train,water-09,SYN-WATER-09-1
+SYN-WATER-09-3,Residents report that the public water tap near Velachery market has been broken for a week.,water,medium,English,Velachery,train,water-09,SYN-WATER-09-1
+SYN-WATER-09-4,Please investigate: A damaged community tap near Velachery market has no usable water.,water,medium,English,Velachery,train,water-09,SYN-WATER-09-1
+SYN-WATER-10-1,Residents need advance notice of planned water shutdowns in Adyar.,water,low,English,Adyar,train,water-10,
+SYN-WATER-10-2,Please inform households in Adyar before scheduled supply interruptions.,water,low,English,Adyar,train,water-10,SYN-WATER-10-1
+SYN-WATER-10-3,Residents report that residents need advance notice of planned water shutdowns in Adyar.,water,low,English,Adyar,train,water-10,SYN-WATER-10-1
+SYN-WATER-10-4,Please investigate: Please inform households in Adyar before scheduled supply interruptions.,water,low,English,Adyar,train,water-10,SYN-WATER-10-1
+SYN-WATER-11-1,A leaking valve is wasting water near Bharathi Street.,water,medium,English,Mylapore,train,water-11,
+SYN-WATER-11-2,Water continuously leaks from a supply valve beside Bharathi Street.,water,medium,English,Mylapore,train,water-11,SYN-WATER-11-1
+SYN-WATER-11-3,Residents report that a leaking valve is wasting water near Bharathi Street.,water,medium,English,Mylapore,train,water-11,SYN-WATER-11-1
+SYN-WATER-11-4,Please investigate: Water continuously leaks from a supply valve beside Bharathi Street.,water,medium,English,Mylapore,train,water-11,SYN-WATER-11-1
+SYN-WATER-12-1,Several households on Lake View Road report stomach illness after using the tap supply.,water,high,English,T. Nagar,train,water-12,
+SYN-WATER-12-2,Residents on Lake View Road became unwell after drinking the supplied water.,water,high,English,T. Nagar,train,water-12,SYN-WATER-12-1
+SYN-WATER-12-3,Residents report that several households on Lake View Road report stomach illness after using the tap supply.,water,high,English,T. Nagar,train,water-12,SYN-WATER-12-1
+SYN-WATER-12-4,Please investigate: Residents on Lake View Road became unwell after drinking the supplied water.,water,high,English,T. Nagar,train,water-12,SYN-WATER-12-1
+SYN-WATER-13-1,Please repair the water meter reading display in Anna Nagar.,water,low,English,Anna Nagar,train,water-13,
+SYN-WATER-13-2,Residents request maintenance for a faded water meter in Anna Nagar.,water,low,English,Anna Nagar,train,water-13,SYN-WATER-13-1
+SYN-WATER-13-3,Residents report that please repair the water meter reading display in Anna Nagar.,water,low,English,Anna Nagar,train,water-13,SYN-WATER-13-1
+SYN-WATER-13-4,Please investigate: Residents request maintenance for a faded water meter in Anna Nagar.,water,low,English,Anna Nagar,train,water-13,SYN-WATER-13-1
+SYN-WATER-14-1,Overhead water tank overflow is flooding the lane beside Anna Street.,water,medium,English,Egmore,train,water-14,
+SYN-WATER-14-2,Drinking water from the municipal tank is spilling onto Anna Street.,water,medium,English,Egmore,train,water-14,SYN-WATER-14-1
+SYN-WATER-14-3,Residents report that overhead water tank overflow is flooding the lane beside Anna Street.,water,medium,English,Egmore,train,water-14,SYN-WATER-14-1
+SYN-WATER-14-4,Please investigate: Drinking water from the municipal tank is spilling onto Anna Street.,water,medium,English,Egmore,train,water-14,SYN-WATER-14-1
+SYN-WATER-15-1,Broken water main near Velachery clinic has cut off water to patients.,water,high,English,Velachery,train,water-15,
+SYN-WATER-15-2,Supply pipe failure left the Velachery health centre without tap water.,water,high,English,Velachery,train,water-15,SYN-WATER-15-1
+SYN-WATER-15-3,Residents report that broken water main near Velachery clinic has cut off water to patients.,water,high,English,Velachery,train,water-15,SYN-WATER-15-1
+SYN-WATER-15-4,Please investigate: Supply pipe failure left the Velachery health centre without tap water.,water,high,English,Velachery,train,water-15,SYN-WATER-15-1
+SYN-ROADS-04-1,Rain has washed away the road surface near Adyar school.,roads,high,English,Adyar,train,roads-04,
+SYN-ROADS-04-2,The road beside Adyar school has collapsed after heavy rain.,roads,high,English,Adyar,train,roads-04,SYN-ROADS-04-1
+SYN-ROADS-04-3,Residents report that rain has washed away the road surface near Adyar school.,roads,high,English,Adyar,train,roads-04,SYN-ROADS-04-1
+SYN-ROADS-04-4,Please investigate: The road beside Adyar school has collapsed after heavy rain.,roads,high,English,Adyar,train,roads-04,SYN-ROADS-04-1
+SYN-ROADS-05-1,A storm drain cover is missing beside Bharathi Street.,roads,medium,English,Mylapore,train,roads-05,
+SYN-ROADS-05-2,The cover over a roadside drain on Bharathi Street has disappeared.,roads,medium,English,Mylapore,train,roads-05,SYN-ROADS-05-1
+SYN-ROADS-05-3,Residents report that a storm drain cover is missing beside Bharathi Street.,roads,medium,English,Mylapore,train,roads-05,SYN-ROADS-05-1
+SYN-ROADS-05-4,Please investigate: The cover over a roadside drain on Bharathi Street has disappeared.,roads,medium,English,Mylapore,train,roads-05,SYN-ROADS-05-1
+SYN-ROADS-07-1,The footpath paving on Gandhi Road is broken and uneven.,roads,medium,English,Anna Nagar,train,roads-07,
+SYN-ROADS-07-2,Cracked pavement on Gandhi Road makes walking difficult.,roads,medium,English,Anna Nagar,train,roads-07,SYN-ROADS-07-1
+SYN-ROADS-07-3,Residents report that the footpath paving on Gandhi Road is broken and uneven.,roads,medium,English,Anna Nagar,train,roads-07,SYN-ROADS-07-1
+SYN-ROADS-07-4,Please investigate: Cracked pavement on Gandhi Road makes walking difficult.,roads,medium,English,Anna Nagar,train,roads-07,SYN-ROADS-07-1
+SYN-ROADS-08-1,A damaged bridge approach is restricting buses entering Egmore.,roads,high,English,Egmore,train,roads-08,
+SYN-ROADS-08-2,Buses cannot safely use the broken bridge access road in Egmore.,roads,high,English,Egmore,train,roads-08,SYN-ROADS-08-1
+SYN-ROADS-08-3,Residents report that a damaged bridge approach is restricting buses entering Egmore.,roads,high,English,Egmore,train,roads-08,SYN-ROADS-08-1
+SYN-ROADS-08-4,Please investigate: Buses cannot safely use the broken bridge access road in Egmore.,roads,high,English,Egmore,train,roads-08,SYN-ROADS-08-1
+SYN-ROADS-09-1,Street vendors and parked vehicles block the walkway on Nehru Lane.,roads,medium,English,Velachery,train,roads-09,
+SYN-ROADS-09-2,Pedestrians are forced into traffic because Nehru Lane footpath is obstructed.,roads,medium,English,Velachery,train,roads-09,SYN-ROADS-09-1
+SYN-ROADS-09-3,Residents report that street vendors and parked vehicles block the walkway on Nehru Lane.,roads,medium,English,Velachery,train,roads-09,SYN-ROADS-09-1
+SYN-ROADS-09-4,Please investigate: Pedestrians are forced into traffic because Nehru Lane footpath is obstructed.,roads,medium,English,Velachery,train,roads-09,SYN-ROADS-09-1
+SYN-ROADS-10-1,Please repaint the faded pedestrian crossing near Adyar market.,roads,low,English,Adyar,train,roads-10,
+SYN-ROADS-10-2,Residents request fresh zebra-crossing markings by Adyar market.,roads,low,English,Adyar,train,roads-10,SYN-ROADS-10-1
+SYN-ROADS-10-3,Residents report that please repaint the faded pedestrian crossing near Adyar market.,roads,low,English,Adyar,train,roads-10,SYN-ROADS-10-1
+SYN-ROADS-10-4,Please investigate: Residents request fresh zebra-crossing markings by Adyar market.,roads,low,English,Adyar,train,roads-10,SYN-ROADS-10-1
+SYN-ROADS-11-1,A roadside retaining wall is leaning toward homes on Bharathi Street.,roads,high,English,Mylapore,train,roads-11,
+SYN-ROADS-11-2,The unstable road wall beside Bharathi Street appears close to collapse.,roads,high,English,Mylapore,train,roads-11,SYN-ROADS-11-1
+SYN-ROADS-11-3,Residents report that a roadside retaining wall is leaning toward homes on Bharathi Street.,roads,high,English,Mylapore,train,roads-11,SYN-ROADS-11-1
+SYN-ROADS-11-4,Please investigate: The unstable road wall beside Bharathi Street appears close to collapse.,roads,high,English,Mylapore,train,roads-11,SYN-ROADS-11-1
+SYN-ROADS-12-1,Rainwater remains on the uneven carriageway at Lake View Road.,roads,medium,English,T. Nagar,train,roads-12,
+SYN-ROADS-12-2,Poor road grading leaves standing rainwater along Lake View Road.,roads,medium,English,T. Nagar,train,roads-12,SYN-ROADS-12-1
+SYN-ROADS-12-3,Residents report that rainwater remains on the uneven carriageway at Lake View Road.,roads,medium,English,T. Nagar,train,roads-12,SYN-ROADS-12-1
+SYN-ROADS-12-4,Please investigate: Poor road grading leaves standing rainwater along Lake View Road.,roads,medium,English,T. Nagar,train,roads-12,SYN-ROADS-12-1
+SYN-ROADS-13-1,Please install warning signage before the sharp curve on Gandhi Road.,roads,low,English,Anna Nagar,train,roads-13,
+SYN-ROADS-13-2,Residents request a caution board and road markings on Gandhi Road.,roads,low,English,Anna Nagar,train,roads-13,SYN-ROADS-13-1
+SYN-ROADS-13-3,Residents report that please install warning signage before the sharp curve on Gandhi Road.,roads,low,English,Anna Nagar,train,roads-13,SYN-ROADS-13-1
+SYN-ROADS-13-4,Please investigate: Residents request a caution board and road markings on Gandhi Road.,roads,low,English,Anna Nagar,train,roads-13,SYN-ROADS-13-1
+SYN-ROADS-14-1,Loose gravel on the newly patched road at Anna Street causes skidding.,roads,medium,English,Egmore,train,roads-14,
+SYN-ROADS-14-2,Uncompacted tarmac and potholes remain on the carriageway in Egmore.,roads,medium,English,Egmore,train,roads-14,SYN-ROADS-14-1
+SYN-ROADS-14-3,Residents report that loose gravel on the newly patched road at Anna Street causes skidding.,roads,medium,English,Egmore,train,roads-14,SYN-ROADS-14-1
+SYN-ROADS-14-4,Please investigate: Uncompacted tarmac and potholes remain on the carriageway in Egmore.,roads,medium,English,Egmore,train,roads-14,SYN-ROADS-14-1
+SYN-ROADS-15-1,Please construct a speed hump near the residential lane on Nehru Lane.,roads,low,English,Velachery,train,roads-15,
+SYN-ROADS-15-2,Families request a pedestrian crossing and traffic-calming speed breaker on Nehru Lane.,roads,low,English,Velachery,train,roads-15,SYN-ROADS-15-1
+SYN-ROADS-15-3,Residents report that please construct a speed hump near the residential lane on Nehru Lane.,roads,low,English,Velachery,train,roads-15,SYN-ROADS-15-1
+SYN-ROADS-15-4,Please investigate: Families request a pedestrian crossing and traffic-calming speed breaker on Nehru Lane.,roads,low,English,Velachery,train,roads-15,SYN-ROADS-15-1
+SYN-ELECTRICITY-04-1,A transformer near Adyar market is making loud bursts and shutting off.,electricity,medium,English,Adyar,train,electricity-04,
+SYN-ELECTRICITY-04-2,The Adyar market transformer repeatedly trips with a loud noise.,electricity,medium,English,Adyar,train,electricity-04,SYN-ELECTRICITY-04-1
+SYN-ELECTRICITY-04-3,Residents report that a transformer near Adyar market is making loud bursts and shutting off.,electricity,medium,English,Adyar,train,electricity-04,SYN-ELECTRICITY-04-1
+SYN-ELECTRICITY-04-4,Please investigate: The Adyar market transformer repeatedly trips with a loud noise.,electricity,medium,English,Adyar,train,electricity-04,SYN-ELECTRICITY-04-1
+SYN-ELECTRICITY-06-1,A storm-damaged electric pole is leaning over Lake View Road.,electricity,high,English,T. Nagar,train,electricity-06,
+SYN-ELECTRICITY-06-2,The power pole beside Lake View Road tilted after the storm and may fall.,electricity,high,English,T. Nagar,train,electricity-06,SYN-ELECTRICITY-06-1
+SYN-ELECTRICITY-06-3,Residents report that a storm-damaged electric pole is leaning over Lake View Road.,electricity,high,English,T. Nagar,train,electricity-06,SYN-ELECTRICITY-06-1
+SYN-ELECTRICITY-06-4,Please investigate: The power pole beside Lake View Road tilted after the storm and may fall.,electricity,high,English,T. Nagar,train,electricity-06,SYN-ELECTRICITY-06-1
+SYN-ELECTRICITY-07-1,Voltage drops repeatedly damage appliances on Gandhi Road.,electricity,medium,English,Anna Nagar,train,electricity-07,
+SYN-ELECTRICITY-07-2,Homes on Gandhi Road experience frequent low-voltage supply.,electricity,medium,English,Anna Nagar,train,electricity-07,SYN-ELECTRICITY-07-1
+SYN-ELECTRICITY-07-3,Residents report that voltage drops repeatedly damage appliances on Gandhi Road.,electricity,medium,English,Anna Nagar,train,electricity-07,SYN-ELECTRICITY-07-1
+SYN-ELECTRICITY-07-4,Please investigate: Homes on Gandhi Road experience frequent low-voltage supply.,electricity,medium,English,Anna Nagar,train,electricity-07,SYN-ELECTRICITY-07-1
+SYN-ELECTRICITY-08-1,A fallen power cable is blocking the entrance to Egmore school.,electricity,high,English,Egmore,train,electricity-08,
+SYN-ELECTRICITY-08-2,An electric cable has fallen across the school approach in Egmore.,electricity,high,English,Egmore,train,electricity-08,SYN-ELECTRICITY-08-1
+SYN-ELECTRICITY-08-3,Residents report that a fallen power cable is blocking the entrance to Egmore school.,electricity,high,English,Egmore,train,electricity-08,SYN-ELECTRICITY-08-1
+SYN-ELECTRICITY-08-4,Please investigate: An electric cable has fallen across the school approach in Egmore.,electricity,high,English,Egmore,train,electricity-08,SYN-ELECTRICITY-08-1
+SYN-ELECTRICITY-09-1,The electricity meter box in Velachery community hall is broken.,electricity,medium,English,Velachery,train,electricity-09,
+SYN-ELECTRICITY-09-2,Residents report a damaged meter panel at the Velachery hall.,electricity,medium,English,Velachery,train,electricity-09,SYN-ELECTRICITY-09-1
+SYN-ELECTRICITY-09-3,Residents report that the electricity meter box in Velachery community hall is broken.,electricity,medium,English,Velachery,train,electricity-09,SYN-ELECTRICITY-09-1
+SYN-ELECTRICITY-09-4,Please investigate: Residents report a damaged meter panel at the Velachery hall.,electricity,medium,English,Velachery,train,electricity-09,SYN-ELECTRICITY-09-1
+SYN-ELECTRICITY-10-1,Please notify residents in Adyar before planned maintenance outages.,electricity,low,English,Adyar,train,electricity-10,
+SYN-ELECTRICITY-10-2,Households in Adyar request advance notice of scheduled power cuts.,electricity,low,English,Adyar,train,electricity-10,SYN-ELECTRICITY-10-1
+SYN-ELECTRICITY-10-3,Residents report that please notify residents in Adyar before planned maintenance outages.,electricity,low,English,Adyar,train,electricity-10,SYN-ELECTRICITY-10-1
+SYN-ELECTRICITY-10-4,Please investigate: Households in Adyar request advance notice of scheduled power cuts.,electricity,low,English,Adyar,train,electricity-10,SYN-ELECTRICITY-10-1
+SYN-ELECTRICITY-11-1,Sparks are coming from the junction box outside homes on Bharathi Street.,electricity,high,English,Mylapore,train,electricity-11,
+SYN-ELECTRICITY-11-2,The electrical connection box on Bharathi Street is sparking near residences.,electricity,high,English,Mylapore,train,electricity-11,SYN-ELECTRICITY-11-1
+SYN-ELECTRICITY-11-3,Residents report that sparks are coming from the junction box outside homes on Bharathi Street.,electricity,high,English,Mylapore,train,electricity-11,SYN-ELECTRICITY-11-1
+SYN-ELECTRICITY-11-4,Please investigate: The electrical connection box on Bharathi Street is sparking near residences.,electricity,high,English,Mylapore,train,electricity-11,SYN-ELECTRICITY-11-1
+SYN-ELECTRICITY-12-1,The street lights on Lake View Road switch off every evening.,electricity,medium,English,T. Nagar,train,electricity-12,
+SYN-ELECTRICITY-12-2,Lamps on Lake View Road fail soon after being switched on.,electricity,medium,English,T. Nagar,train,electricity-12,SYN-ELECTRICITY-12-1
+SYN-ELECTRICITY-12-3,Residents report that the street lights on Lake View Road switch off every evening.,electricity,medium,English,T. Nagar,train,electricity-12,SYN-ELECTRICITY-12-1
+SYN-ELECTRICITY-12-4,Please investigate: Lamps on Lake View Road fail soon after being switched on.,electricity,medium,English,T. Nagar,train,electricity-12,SYN-ELECTRICITY-12-1
+SYN-ELECTRICITY-13-1,Please replace the dim street lamp bulbs along Gandhi Road.,electricity,low,English,Anna Nagar,train,electricity-13,
+SYN-ELECTRICITY-13-2,Residents request brighter LED street lights at the dark junction on Gandhi Road.,electricity,low,English,Anna Nagar,train,electricity-13,SYN-ELECTRICITY-13-1
+SYN-ELECTRICITY-13-3,Residents report that please replace the dim street lamp bulbs along Gandhi Road.,electricity,low,English,Anna Nagar,train,electricity-13,SYN-ELECTRICITY-13-1
+SYN-ELECTRICITY-13-4,Please investigate: Residents request brighter LED street lights at the dark junction on Gandhi Road.,electricity,low,English,Anna Nagar,train,electricity-13,SYN-ELECTRICITY-13-1
+SYN-ELECTRICITY-14-1,Frequent power fluctuations are tripping motors in Egmore.,electricity,medium,English,Egmore,train,electricity-14,
+SYN-ELECTRICITY-14-2,Unstable voltage and transformer noise disrupt electricity supply in Egmore.,electricity,medium,English,Egmore,train,electricity-14,SYN-ELECTRICITY-14-1
+SYN-ELECTRICITY-14-3,Residents report that frequent power fluctuations are tripping motors in Egmore.,electricity,medium,English,Egmore,train,electricity-14,SYN-ELECTRICITY-14-1
+SYN-ELECTRICITY-14-4,Please investigate: Unstable voltage and transformer noise disrupt electricity supply in Egmore.,electricity,medium,English,Egmore,train,electricity-14,SYN-ELECTRICITY-14-1
+SYN-ELECTRICITY-15-1,An electric feeder pillar door is broken open on Nehru Lane.,electricity,high,English,Velachery,train,electricity-15,
+SYN-ELECTRICITY-15-2,Exposed high-voltage electrical cables inside the box pose a shock hazard on Nehru Lane.,electricity,high,English,Velachery,train,electricity-15,SYN-ELECTRICITY-15-1
+SYN-ELECTRICITY-15-3,Residents report that an electric feeder pillar door is broken open on Nehru Lane.,electricity,high,English,Velachery,train,electricity-15,SYN-ELECTRICITY-15-1
+SYN-ELECTRICITY-15-4,Please investigate: Exposed high-voltage electrical cables inside the box pose a shock hazard on Nehru Lane.,electricity,high,English,Velachery,train,electricity-15,SYN-ELECTRICITY-15-1
+SYN-SANITATION-04-1,Mosquitoes are breeding in standing water near homes in Adyar.,sanitation,high,English,Adyar,train,sanitation-04,
+SYN-SANITATION-04-2,Stagnant water beside residences in Adyar is attracting mosquitoes.,sanitation,high,English,Adyar,train,sanitation-04,SYN-SANITATION-04-1
+SYN-SANITATION-04-3,Residents report that mosquitoes are breeding in standing water near homes in Adyar.,sanitation,high,English,Adyar,train,sanitation-04,SYN-SANITATION-04-1
+SYN-SANITATION-04-4,Please investigate: Stagnant water beside residences in Adyar is attracting mosquitoes.,sanitation,high,English,Adyar,train,sanitation-04,SYN-SANITATION-04-1
+SYN-SANITATION-06-1,The community bin near Lake View Road is broken and leaking waste.,sanitation,medium,English,T. Nagar,train,sanitation-06,
+SYN-SANITATION-06-2,A damaged waste container is spilling rubbish beside Lake View Road.,sanitation,medium,English,T. Nagar,train,sanitation-06,SYN-SANITATION-06-1
+SYN-SANITATION-06-3,Residents report that the community bin near Lake View Road is broken and leaking waste.,sanitation,medium,English,T. Nagar,train,sanitation-06,SYN-SANITATION-06-1
+SYN-SANITATION-06-4,Please investigate: A damaged waste container is spilling rubbish beside Lake View Road.,sanitation,medium,English,T. Nagar,train,sanitation-06,SYN-SANITATION-06-1
+SYN-SANITATION-07-1,Construction waste has blocked the storm drain on Gandhi Road.,sanitation,high,English,Anna Nagar,train,sanitation-07,
+SYN-SANITATION-07-2,Building debris is preventing rainwater from draining along Gandhi Road.,sanitation,high,English,Anna Nagar,train,sanitation-07,SYN-SANITATION-07-1
+SYN-SANITATION-07-3,Residents report that construction waste has blocked the storm drain on Gandhi Road.,sanitation,high,English,Anna Nagar,train,sanitation-07,SYN-SANITATION-07-1
+SYN-SANITATION-07-4,Please investigate: Building debris is preventing rainwater from draining along Gandhi Road.,sanitation,high,English,Anna Nagar,train,sanitation-07,SYN-SANITATION-07-1
+SYN-SANITATION-08-1,No street cleaning has taken place around Egmore market this week.,sanitation,medium,English,Egmore,train,sanitation-08,
+SYN-SANITATION-08-2,The lanes near Egmore market have not been swept for several days.,sanitation,medium,English,Egmore,train,sanitation-08,SYN-SANITATION-08-1
+SYN-SANITATION-08-3,Residents report that no street cleaning has taken place around Egmore market this week.,sanitation,medium,English,Egmore,train,sanitation-08,SYN-SANITATION-08-1
+SYN-SANITATION-08-4,Please investigate: The lanes near Egmore market have not been swept for several days.,sanitation,medium,English,Egmore,train,sanitation-08,SYN-SANITATION-08-1
+SYN-SANITATION-09-1,Please install a covered community bin near Velachery bus stop.,sanitation,low,English,Velachery,train,sanitation-09,
+SYN-SANITATION-09-2,Residents request a lidded garbage bin beside the Velachery bus stop.,sanitation,low,English,Velachery,train,sanitation-09,SYN-SANITATION-09-1
+SYN-SANITATION-09-3,Residents report that please install a covered community bin near Velachery bus stop.,sanitation,low,English,Velachery,train,sanitation-09,SYN-SANITATION-09-1
+SYN-SANITATION-09-4,Please investigate: Residents request a lidded garbage bin beside the Velachery bus stop.,sanitation,low,English,Velachery,train,sanitation-09,SYN-SANITATION-09-1
+SYN-SANITATION-10-1,Open sewage is flowing beside the homes on Periyar Nagar.,sanitation,high,English,Adyar,train,sanitation-10,
+SYN-SANITATION-10-2,Raw wastewater runs along the residential lane at Periyar Nagar.,sanitation,high,English,Adyar,train,sanitation-10,SYN-SANITATION-10-1
+SYN-SANITATION-10-3,Residents report that open sewage is flowing beside the homes on Periyar Nagar.,sanitation,high,English,Adyar,train,sanitation-10,SYN-SANITATION-10-1
+SYN-SANITATION-10-4,Please investigate: Raw wastewater runs along the residential lane at Periyar Nagar.,sanitation,high,English,Adyar,train,sanitation-10,SYN-SANITATION-10-1
+SYN-SANITATION-11-1,The garbage vehicle regularly skips the end of Bharathi Street.,sanitation,medium,English,Mylapore,train,sanitation-11,
+SYN-SANITATION-11-2,Waste pickup misses several houses at the far end of Bharathi Street.,sanitation,medium,English,Mylapore,train,sanitation-11,SYN-SANITATION-11-1
+SYN-SANITATION-11-3,Residents report that the garbage vehicle regularly skips the end of Bharathi Street.,sanitation,medium,English,Mylapore,train,sanitation-11,SYN-SANITATION-11-1
+SYN-SANITATION-11-4,Please investigate: Waste pickup misses several houses at the far end of Bharathi Street.,sanitation,medium,English,Mylapore,train,sanitation-11,SYN-SANITATION-11-1
+SYN-SANITATION-12-1,A drain blockage is causing foul water to enter homes on Lake View Road.,sanitation,high,English,T. Nagar,train,sanitation-12,
+SYN-SANITATION-12-2,Homes on Lake View Road are flooded by wastewater from a blocked drain.,sanitation,high,English,T. Nagar,train,sanitation-12,SYN-SANITATION-12-1
+SYN-SANITATION-12-3,Residents report that a drain blockage is causing foul water to enter homes on Lake View Road.,sanitation,high,English,T. Nagar,train,sanitation-12,SYN-SANITATION-12-1
+SYN-SANITATION-12-4,Please investigate: Homes on Lake View Road are flooded by wastewater from a blocked drain.,sanitation,high,English,T. Nagar,train,sanitation-12,SYN-SANITATION-12-1
+SYN-SANITATION-13-1,Clogged storm drains on Gandhi Road smell of stagnant sewage.,sanitation,medium,English,Anna Nagar,train,sanitation-13,
+SYN-SANITATION-13-2,Overflowing wastewater from blocked sanitation drains pools along Gandhi Road.,sanitation,medium,English,Anna Nagar,train,sanitation-13,SYN-SANITATION-13-1
+SYN-SANITATION-13-3,Residents report that clogged storm drains on Gandhi Road smell of stagnant sewage.,sanitation,medium,English,Anna Nagar,train,sanitation-13,SYN-SANITATION-13-1
+SYN-SANITATION-13-4,Please investigate: Overflowing wastewater from blocked sanitation drains pools along Gandhi Road.,sanitation,medium,English,Anna Nagar,train,sanitation-13,SYN-SANITATION-13-1
+SYN-SANITATION-14-1,Please arrange weekly fogging for mosquito control in Egmore.,sanitation,low,English,Egmore,train,sanitation-14,
+SYN-SANITATION-14-2,Residents request routine sanitation spraying around Egmore.,sanitation,low,English,Egmore,train,sanitation-14,SYN-SANITATION-14-1
+SYN-SANITATION-14-3,Residents report that please arrange weekly fogging for mosquito control in Egmore.,sanitation,low,English,Egmore,train,sanitation-14,SYN-SANITATION-14-1
+SYN-SANITATION-14-4,Please investigate: Residents request routine sanitation spraying around Egmore.,sanitation,low,English,Egmore,train,sanitation-14,SYN-SANITATION-14-1
+SYN-SANITATION-15-1,Dead animal waste has not been cleared from Nehru Lane for days.,sanitation,high,English,Velachery,train,sanitation-15,
+SYN-SANITATION-15-2,Uncollected organic waste is causing severe foul odour near homes on Nehru Lane.,sanitation,high,English,Velachery,train,sanitation-15,SYN-SANITATION-15-1
+SYN-SANITATION-15-3,Residents report that dead animal waste has not been cleared from Nehru Lane for days.,sanitation,high,English,Velachery,train,sanitation-15,SYN-SANITATION-15-1
+SYN-SANITATION-15-4,Please investigate: Uncollected organic waste is causing severe foul odour near homes on Nehru Lane.,sanitation,high,English,Velachery,train,sanitation-15,SYN-SANITATION-15-1
+SYN-HEALTH-04-1,An emergency ambulance did not arrive at Periyar Nagar in time.,health,high,English,Adyar,train,health-04,
+SYN-HEALTH-04-2,A patient on Periyar Nagar waited for an ambulance during a medical emergency.,health,high,English,Adyar,train,health-04,SYN-HEALTH-04-1
+SYN-HEALTH-04-3,Residents report that an emergency ambulance did not arrive at Periyar Nagar in time.,health,high,English,Adyar,train,health-04,SYN-HEALTH-04-1
+SYN-HEALTH-04-4,Please investigate: A patient on Periyar Nagar waited for an ambulance during a medical emergency.,health,high,English,Adyar,train,health-04,SYN-HEALTH-04-1
+SYN-HEALTH-06-1,The vaccination room at T. Nagar clinic is closed during posted hours.,health,medium,English,T. Nagar,train,health-06,
+SYN-HEALTH-06-2,Residents found the T. Nagar immunisation room shut at its advertised time.,health,medium,English,T. Nagar,train,health-06,SYN-HEALTH-06-1
+SYN-HEALTH-06-3,Residents report that the vaccination room at T. Nagar clinic is closed during posted hours.,health,medium,English,T. Nagar,train,health-06,SYN-HEALTH-06-1
+SYN-HEALTH-06-4,Please investigate: Residents found the T. Nagar immunisation room shut at its advertised time.,health,medium,English,T. Nagar,train,health-06,SYN-HEALTH-06-1
+SYN-HEALTH-07-1,The oxygen supply at Anna Nagar health centre is not working.,health,high,English,Anna Nagar,train,health-07,
+SYN-HEALTH-07-2,Patients at Anna Nagar clinic cannot access the non-functioning oxygen equipment.,health,high,English,Anna Nagar,train,health-07,SYN-HEALTH-07-1
+SYN-HEALTH-07-3,Residents report that the oxygen supply at Anna Nagar health centre is not working.,health,high,English,Anna Nagar,train,health-07,SYN-HEALTH-07-1
+SYN-HEALTH-07-4,Please investigate: Patients at Anna Nagar clinic cannot access the non-functioning oxygen equipment.,health,high,English,Anna Nagar,train,health-07,SYN-HEALTH-07-1
+SYN-HEALTH-08-1,Essential diabetes medicine has been unavailable for a week in Egmore.,health,medium,English,Egmore,train,health-08,
+SYN-HEALTH-08-2,The Egmore health centre has had no diabetes tablets for seven days.,health,medium,English,Egmore,train,health-08,SYN-HEALTH-08-1
+SYN-HEALTH-08-3,Residents report that essential diabetes medicine has been unavailable for a week in Egmore.,health,medium,English,Egmore,train,health-08,SYN-HEALTH-08-1
+SYN-HEALTH-08-4,Please investigate: The Egmore health centre has had no diabetes tablets for seven days.,health,medium,English,Egmore,train,health-08,SYN-HEALTH-08-1
+SYN-HEALTH-09-1,Please display the updated doctor schedule at Velachery clinic.,health,low,English,Velachery,train,health-09,
+SYN-HEALTH-09-2,Patients request clear visiting hours for doctors at the Velachery centre.,health,low,English,Velachery,train,health-09,SYN-HEALTH-09-1
+SYN-HEALTH-09-3,Residents report that please display the updated doctor schedule at Velachery clinic.,health,low,English,Velachery,train,health-09,SYN-HEALTH-09-1
+SYN-HEALTH-09-4,Please investigate: Patients request clear visiting hours for doctors at the Velachery centre.,health,low,English,Velachery,train,health-09,SYN-HEALTH-09-1
+SYN-HEALTH-10-1,A child with breathing difficulty was turned away from the Adyar clinic.,health,high,English,Adyar,train,health-10,
+SYN-HEALTH-10-2,The Adyar health centre refused urgent care to a child struggling to breathe.,health,high,English,Adyar,train,health-10,SYN-HEALTH-10-1
+SYN-HEALTH-10-3,Residents report that a child with breathing difficulty was turned away from the Adyar clinic.,health,high,English,Adyar,train,health-10,SYN-HEALTH-10-1
+SYN-HEALTH-10-4,Please investigate: The Adyar health centre refused urgent care to a child struggling to breathe.,health,high,English,Adyar,train,health-10,SYN-HEALTH-10-1
+SYN-HEALTH-11-1,The maternity clinic in Mylapore has no working examination light.,health,medium,English,Mylapore,train,health-11,
+SYN-HEALTH-11-2,A broken examination lamp is affecting maternity check-ups in Mylapore.,health,medium,English,Mylapore,train,health-11,SYN-HEALTH-11-1
+SYN-HEALTH-11-3,Residents report that the maternity clinic in Mylapore has no working examination light.,health,medium,English,Mylapore,train,health-11,SYN-HEALTH-11-1
+SYN-HEALTH-11-4,Please investigate: A broken examination lamp is affecting maternity check-ups in Mylapore.,health,medium,English,Mylapore,train,health-11,SYN-HEALTH-11-1
+SYN-HEALTH-12-1,Uncollected medical waste is left outside the clinic on Lake View Road.,health,high,English,T. Nagar,train,health-12,
+SYN-HEALTH-12-2,Medical waste has been dumped outside the health centre on Lake View Road.,health,high,English,T. Nagar,train,health-12,SYN-HEALTH-12-1
+SYN-HEALTH-12-3,Residents report that uncollected medical waste is left outside the clinic on Lake View Road.,health,high,English,T. Nagar,train,health-12,SYN-HEALTH-12-1
+SYN-HEALTH-12-4,Please investigate: Medical waste has been dumped outside the health centre on Lake View Road.,health,high,English,T. Nagar,train,health-12,SYN-HEALTH-12-1
+SYN-HEALTH-13-1,Please publish vaccination camp dates for the Anna Nagar health centre.,health,low,English,Anna Nagar,train,health-13,
+SYN-HEALTH-13-2,Parents request advance clinic schedules for child immunisation in Anna Nagar.,health,low,English,Anna Nagar,train,health-13,SYN-HEALTH-13-1
+SYN-HEALTH-13-3,Residents report that please publish vaccination camp dates for the Anna Nagar health centre.,health,low,English,Anna Nagar,train,health-13,SYN-HEALTH-13-1
+SYN-HEALTH-13-4,Please investigate: Parents request advance clinic schedules for child immunisation in Anna Nagar.,health,low,English,Anna Nagar,train,health-13,SYN-HEALTH-13-1
+SYN-HEALTH-14-1,The blood testing lab at Egmore clinic lacks basic reagents.,health,medium,English,Egmore,train,health-14,
+SYN-HEALTH-14-2,Patients cannot get routine diagnostic tests at the Egmore health post.,health,medium,English,Egmore,train,health-14,SYN-HEALTH-14-1
+SYN-HEALTH-14-3,Residents report that the blood testing lab at Egmore clinic lacks basic reagents.,health,medium,English,Egmore,train,health-14,SYN-HEALTH-14-1
+SYN-HEALTH-14-4,Please investigate: Patients cannot get routine diagnostic tests at the Egmore health post.,health,medium,English,Egmore,train,health-14,SYN-HEALTH-14-1
+SYN-HEALTH-15-1,A pregnant woman in Velachery could not get emergency transport.,health,high,English,Velachery,train,health-15,
+SYN-HEALTH-15-2,The municipal ambulance helpline failed to dispatch a vehicle to Velachery.,health,high,English,Velachery,train,health-15,SYN-HEALTH-15-1
+SYN-HEALTH-15-3,Residents report that a pregnant woman in Velachery could not get emergency transport.,health,high,English,Velachery,train,health-15,SYN-HEALTH-15-1
+SYN-HEALTH-15-4,Please investigate: The municipal ambulance helpline failed to dispatch a vehicle to Velachery.,health,high,English,Velachery,train,health-15,SYN-HEALTH-15-1
+SYN-POLICE-05-1,Loudspeakers continue late at night near homes on Bharathi Street.,police,medium,English,Mylapore,train,police-05,
+SYN-POLICE-05-2,Residents on Bharathi Street report repeated late-night noise disturbances.,police,medium,English,Mylapore,train,police-05,SYN-POLICE-05-1
+SYN-POLICE-05-3,Residents report that loudspeakers continue late at night near homes on Bharathi Street.,police,medium,English,Mylapore,train,police-05,SYN-POLICE-05-1
+SYN-POLICE-05-4,Please investigate: Residents on Bharathi Street report repeated late-night noise disturbances.,police,medium,English,Mylapore,train,police-05,SYN-POLICE-05-1
+SYN-POLICE-06-1,A group is threatening pedestrians near T. Nagar market after dark.,police,high,English,T. Nagar,train,police-06,
+SYN-POLICE-06-2,People feel unsafe because of recurring threats near T. Nagar market.,police,high,English,T. Nagar,train,police-06,SYN-POLICE-06-1
+SYN-POLICE-06-3,Residents report that a group is threatening pedestrians near T. Nagar market after dark.,police,high,English,T. Nagar,train,police-06,SYN-POLICE-06-1
+SYN-POLICE-06-4,Please investigate: People feel unsafe because of recurring threats near T. Nagar market.,police,high,English,T. Nagar,train,police-06,SYN-POLICE-06-1
+SYN-POLICE-07-1,Vehicles ignore the one-way rule on Gandhi Road every morning.,police,medium,English,Anna Nagar,train,police-07,
+SYN-POLICE-07-2,Drivers repeatedly travel the wrong way along Gandhi Road.,police,medium,English,Anna Nagar,train,police-07,SYN-POLICE-07-1
+SYN-POLICE-07-3,Residents report that vehicles ignore the one-way rule on Gandhi Road every morning.,police,medium,English,Anna Nagar,train,police-07,SYN-POLICE-07-1
+SYN-POLICE-07-4,Please investigate: Drivers repeatedly travel the wrong way along Gandhi Road.,police,medium,English,Anna Nagar,train,police-07,SYN-POLICE-07-1
+SYN-POLICE-08-1,A missing person report from Egmore has not received a response.,police,high,English,Egmore,train,police-08,
+SYN-POLICE-08-2,Residents say their missing-person complaint in Egmore remains unattended.,police,high,English,Egmore,train,police-08,SYN-POLICE-08-1
+SYN-POLICE-08-3,Residents report that a missing person report from Egmore has not received a response.,police,high,English,Egmore,train,police-08,SYN-POLICE-08-1
+SYN-POLICE-08-4,Please investigate: Residents say their missing-person complaint in Egmore remains unattended.,police,high,English,Egmore,train,police-08,SYN-POLICE-08-1
+SYN-POLICE-09-1,Please provide a neighborhood police contact for Velachery.,police,low,English,Velachery,train,police-09,
+SYN-POLICE-09-2,Residents request the local police station contact details for Velachery.,police,low,English,Velachery,train,police-09,SYN-POLICE-09-1
+SYN-POLICE-09-3,Residents report that please provide a neighborhood police contact for Velachery.,police,low,English,Velachery,train,police-09,SYN-POLICE-09-1
+SYN-POLICE-09-4,Please investigate: Residents request the local police station contact details for Velachery.,police,low,English,Velachery,train,police-09,SYN-POLICE-09-1
+SYN-POLICE-10-1,Heavy vehicles speed past the school on Periyar Nagar.,police,medium,English,Adyar,train,police-10,
+SYN-POLICE-10-2,Large vehicles drive too fast beside the school on Periyar Nagar.,police,medium,English,Adyar,train,police-10,SYN-POLICE-10-1
+SYN-POLICE-10-3,Residents report that heavy vehicles speed past the school on Periyar Nagar.,police,medium,English,Adyar,train,police-10,SYN-POLICE-10-1
+SYN-POLICE-10-4,Please investigate: Large vehicles drive too fast beside the school on Periyar Nagar.,police,medium,English,Adyar,train,police-10,SYN-POLICE-10-1
+SYN-POLICE-11-1,A street fight near Mylapore bus stand has left people injured.,police,high,English,Mylapore,train,police-11,
+SYN-POLICE-11-2,People were injured during a violent incident at Mylapore bus stand.,police,high,English,Mylapore,train,police-11,SYN-POLICE-11-1
+SYN-POLICE-11-3,Residents report that a street fight near Mylapore bus stand has left people injured.,police,high,English,Mylapore,train,police-11,SYN-POLICE-11-1
+SYN-POLICE-11-4,Please investigate: People were injured during a violent incident at Mylapore bus stand.,police,high,English,Mylapore,train,police-11,SYN-POLICE-11-1
+SYN-POLICE-12-1,Repeated shop break-ins are reported on Lake View Road.,police,medium,English,T. Nagar,train,police-12,
+SYN-POLICE-12-2,Shop owners along Lake View Road report multiple nighttime break-ins.,police,medium,English,T. Nagar,train,police-12,SYN-POLICE-12-1
+SYN-POLICE-12-3,Residents report that repeated shop break-ins are reported on Lake View Road.,police,medium,English,T. Nagar,train,police-12,SYN-POLICE-12-1
+SYN-POLICE-12-4,Please investigate: Shop owners along Lake View Road report multiple nighttime break-ins.,police,medium,English,T. Nagar,train,police-12,SYN-POLICE-12-1
+SYN-POLICE-13-1,Please increase evening police patrols around Anna Nagar park.,police,low,English,Anna Nagar,train,police-13,
+SYN-POLICE-13-2,Residents request routine beat constable visits near Anna Nagar park.,police,low,English,Anna Nagar,train,police-13,SYN-POLICE-13-1
+SYN-POLICE-13-3,Residents report that please increase evening police patrols around Anna Nagar park.,police,low,English,Anna Nagar,train,police-13,SYN-POLICE-13-1
+SYN-POLICE-13-4,Please investigate: Residents request routine beat constable visits near Anna Nagar park.,police,low,English,Anna Nagar,train,police-13,SYN-POLICE-13-1
+SYN-POLICE-14-1,Unauthorized parking on Anna Street narrows the lane and blocks emergency vehicles.,police,medium,English,Egmore,train,police-14,
+SYN-POLICE-14-2,Illegally parked vans obstruct traffic and create safety risks on Anna Street.,police,medium,English,Egmore,train,police-14,SYN-POLICE-14-1
+SYN-POLICE-14-3,Residents report that unauthorized parking on Anna Street narrows the lane and blocks emergency vehicles.,police,medium,English,Egmore,train,police-14,SYN-POLICE-14-1
+SYN-POLICE-14-4,Please investigate: Illegally parked vans obstruct traffic and create safety risks on Anna Street.,police,medium,English,Egmore,train,police-14,SYN-POLICE-14-1
+SYN-POLICE-15-1,Snatching incidents have occurred twice this week near Nehru Lane.,police,high,English,Velachery,train,police-15,
+SYN-POLICE-15-2,Pedestrians on Nehru Lane report chain-snatching and ask for urgent police action.,police,high,English,Velachery,train,police-15,SYN-POLICE-15-1
+SYN-POLICE-15-3,Residents report that snatching incidents have occurred twice this week near Nehru Lane.,police,high,English,Velachery,train,police-15,SYN-POLICE-15-1
+SYN-POLICE-15-4,Please investigate: Pedestrians on Nehru Lane report chain-snatching and ask for urgent police action.,police,high,English,Velachery,train,police-15,SYN-POLICE-15-1

@@ -1,0 +1,23 @@
+{
+  "classifier": "Word + character TF-IDF and Logistic Regression",
+  "multilingual_classifier": "Multilingual MiniLM embeddings + Logistic Regression",
+  "training_records": 264,
+  "departments": [
+    "electricity",
+    "health",
+    "police",
+    "roads",
+    "sanitation",
+    "water"
+  ],
+  "urgency_labels": [
+    "high",
+    "low",
+    "medium"
+  ],
+  "dataset": "grouped synthetic English-first with multilingual held-out samples",
+  "version": "1.2",
+  "duplicate_method": "sentence-transformers",
+  "duplicate_backend": "sentence-transformers",
+  "duplicate_threshold": 0.52
+}

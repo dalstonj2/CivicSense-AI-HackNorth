@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Petition triage · CivicSense AI{% endblock %}
+{% block content %}
+<section class="page-heading">
+  <div><p class="eyebrow">Intake · ward office</p><h1>Petition triage</h1></div>
+  <p class="intro">Classifies the grievance, flags urgency, summarizes it and finds repeat complaints.</p>
+</section>
+<div class="triage-grid">
+  <section class="card">
+    <label for="petition-text">Citizen petition</label>
+    <textarea id="petition-text" rows="11" placeholder="Paste a citizen petition here…"></textarea>
+    <div class="field-row">
+      <label>Ward
+        <select id="ward">
+          {% for id, ward in wards.items() %}
+          <option value="{{ id }}">{{ ward[0] }} · {{ id }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <button id="analyze-button" class="primary" type="button">Analyze petition</button>
+    </div>
+  </section>
+  <section class="card">
+    <div class="panel-heading"><p class="eyebrow">Analysis</p><span id="status" class="status">Ready</span></div>
+    <div id="result-empty" class="empty">Submit a petition to generate a structured result.</div>
+    <div id="result" hidden>
+      <dl class="result-grid">
+        <div><dt>Department</dt><dd><select id="department">
+          <option value="water">Water Supply</option><option value="roads">Roads</option>
+          <option value="electricity">Electricity</option><option value="sanitation">Sanitation</option>
+          <option value="health">Health</option><option value="police">Police</option><option value="other">Other</option>
+        </select></dd></div>
+        <div><dt>Urgency</dt><dd><select id="urgency">
+          <option value="critical">Critical</option><option value="high">High</option>
+          <option value="medium">Medium</option><option value="low">Low</option>
+        </select></dd></div>
+        <div class="wide"><dt>Summary</dt><dd id="summary"></dd></div>
+        <div class="wide"><dt>Reason</dt><dd id="reason"></dd></div>
+        <div><dt>Language</dt><dd id="language"></dd></div>
+        <div><dt>Confidence</dt><dd id="confidence"></dd></div>
+        <div class="wide"><dt>Classification engine</dt><dd id="engine-source"></dd></div>
+      </dl>
+      <button id="route-button" class="primary wide-button" type="button">Route to register</button>
+    </div>
+    <div id="duplicates"></div>
+  </section>
+</div>
+{% endblock %}
