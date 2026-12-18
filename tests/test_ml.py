@@ -73,7 +73,9 @@ class DatasetTests(unittest.TestCase):
         self.assertEqual(detect_language("Water pipe leak in குடிநீர் குழாய்"), "Mixed")
 
     def test_embeddings_fall_back_to_cpu_on_cuda_error(self):
+        import sys
         from unittest.mock import patch
+        from types import SimpleNamespace
         import numpy as np
         import ml.embeddings as embeddings
 
@@ -93,7 +95,10 @@ class DatasetTests(unittest.TestCase):
             with patch.object(embeddings, "REQUESTED_DEVICE", "auto"), patch.object(
                 embeddings, "get_encoder", wraps=embeddings.get_encoder
             ):
-                with patch("torch.cuda.is_available", return_value=True), patch.object(
+                fake_torch = SimpleNamespace(
+                    cuda=SimpleNamespace(is_available=lambda: True)
+                )
+                with patch.dict(sys.modules, {"torch": fake_torch}), patch.object(
                     embeddings, "_load_sentence_transformer", side_effect=FakeEncoder
                 ):
                     vector = embeddings.encode_text("Water supply issue")
