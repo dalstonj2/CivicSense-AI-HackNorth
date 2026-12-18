@@ -8,13 +8,23 @@ MODEL_NAME = os.getenv(
     "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
 )
 REQUESTED_DEVICE = os.getenv("CIVICSENSE_EMBEDDING_DEVICE", "auto")
+_force_cpu = False
+
+
+def _load_sentence_transformer(device):
+    from sentence_transformers import SentenceTransformer
+
+    try:
+        return SentenceTransformer(MODEL_NAME, device=device, local_files_only=True)
+    except Exception:
+        return SentenceTransformer(MODEL_NAME, device=device)
 
 
 @lru_cache(maxsize=1)
 def get_encoder():
+    global _force_cpu
     try:
         import torch
-        from sentence_transformers import SentenceTransformer
     except ImportError as error:
         raise RuntimeError(
             "Multilingual embedding dependencies are missing. Install requirements-embeddings-gpu.txt."
@@ -24,39 +34,56 @@ def get_encoder():
         raise RuntimeError("CUDA embedding mode requested, but PyTorch cannot access a CUDA GPU.")
     device = (
         "cuda" if REQUESTED_DEVICE == "cuda"
-        else "cpu" if REQUESTED_DEVICE == "cpu"
+        else "cpu" if (REQUESTED_DEVICE == "cpu" or _force_cpu)
         else "cuda" if torch.cuda.is_available()
         else "cpu"
     )
     try:
-        return SentenceTransformer(MODEL_NAME, device=device, local_files_only=True), device
-    except Exception:
-        return SentenceTransformer(MODEL_NAME, device=device), device
+        return _load_sentence_transformer(device), device
+    except RuntimeError as error:
+        if device == "cuda" and REQUESTED_DEVICE == "auto" and "cuda" in str(error).lower():
+            _force_cpu = True
+            return _load_sentence_transformer("cpu"), "cpu"
+        raise
+
+
+def _encode_list(texts, batch_size=16):
+    global _force_cpu
+    encoder, device = get_encoder()
+    try:
+        vectors = encoder.encode(
+            list(texts),
+            batch_size=batch_size,
+            convert_to_numpy=True,
+            normalize_embeddings=True,
+            show_progress_bar=False,
+        )
+    except RuntimeError as error:
+        if device == "cuda" and REQUESTED_DEVICE == "auto" and "cuda" in str(error).lower():
+            _force_cpu = True
+            get_encoder.cache_clear()
+            encode_corpus.cache_clear()
+            encoder, _ = get_encoder()
+            vectors = encoder.encode(
+                list(texts),
+                batch_size=batch_size,
+                convert_to_numpy=True,
+                normalize_embeddings=True,
+                show_progress_bar=False,
+            )
+        else:
+            raise
+    return np.asarray(vectors, dtype=np.float32)
 
 
 def encode_text(text):
     """Encode a single text into a normalized float32 embedding vector."""
-    encoder, _ = get_encoder()
-    vector = encoder.encode(
-        [text],
-        convert_to_numpy=True,
-        normalize_embeddings=True,
-        show_progress_bar=False,
-    )[0]
-    return np.asarray(vector, dtype=np.float32)
+    return _encode_list([text], batch_size=1)[0]
 
 
 @lru_cache(maxsize=4)
 def encode_corpus(texts):
-    encoder, _ = get_encoder()
-    vectors = encoder.encode(
-        list(texts),
-        batch_size=16,
-        convert_to_numpy=True,
-        normalize_embeddings=True,
-        show_progress_bar=False,
-    )
-    return np.asarray(vectors, dtype=np.float32)
+    return _encode_list(texts, batch_size=16)
 
 
 def similarity_scores(query, candidates):

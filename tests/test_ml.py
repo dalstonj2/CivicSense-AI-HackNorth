@@ -72,6 +72,38 @@ class DatasetTests(unittest.TestCase):
         self.assertEqual(detect_language("తాగునీటి పైపు లీక్ అవుతోంది."), "Telugu")
         self.assertEqual(detect_language("Water pipe leak in குடிநீர் குழாய்"), "Mixed")
 
+    def test_embeddings_fall_back_to_cpu_on_cuda_error(self):
+        from unittest.mock import patch
+        import numpy as np
+        import ml.embeddings as embeddings
+
+        class FakeEncoder:
+            def __init__(self, device):
+                self.device = device
+
+            def encode(self, texts, **_kwargs):
+                if self.device == "cuda":
+                    raise RuntimeError("CUDA error: unknown error")
+                return np.ones((len(texts), 4), dtype=np.float32)
+
+        embeddings.get_encoder.cache_clear()
+        embeddings.encode_corpus.cache_clear()
+        embeddings._force_cpu = False
+        try:
+            with patch.object(embeddings, "REQUESTED_DEVICE", "auto"), patch.object(
+                embeddings, "get_encoder", wraps=embeddings.get_encoder
+            ):
+                with patch("torch.cuda.is_available", return_value=True), patch.object(
+                    embeddings, "_load_sentence_transformer", side_effect=FakeEncoder
+                ):
+                    vector = embeddings.encode_text("Water supply issue")
+                    self.assertEqual(vector.shape, (4,))
+                    self.assertTrue(embeddings._force_cpu)
+        finally:
+            embeddings._force_cpu = False
+            embeddings.get_encoder.cache_clear()
+            embeddings.encode_corpus.cache_clear()
+
 
 if __name__ == "__main__":
     unittest.main()

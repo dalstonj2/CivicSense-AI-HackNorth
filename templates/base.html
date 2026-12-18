@@ -4,46 +4,100 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}CivicSense AI{% endblock %}</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("civicsense-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch (error) {
+      console.warn("Could not load the saved CivicSense theme", error);
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600&family=Newsreader:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&family=Newsreader:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/app.css">
 </head>
-<body>
-  <header class="header">
-    <a class="brand" href="/">
-      <span class="seal">CS</span>
-      <span><strong>CivicSense <b>AI</b></strong><small>Petition triage engine</small></span>
-    </a>
-    <nav>
-      <a class="{{ 'active' if active == 'triage' }}" href="/">Triage</a>
-      <a class="{{ 'active' if active == 'register' }}" href="/register">Register</a>
-      <a class="{{ 'active' if active == 'map' }}" href="/map">Hotspot map</a>
-      <a class="{{ 'active' if active == 'evaluation' }}" href="/evaluation">Evaluation</a>
-    </nav>
-  </header>
-  <main>{% block content %}{% endblock %}</main>
-  <footer>Synthetic dataset only · No citizen personal data · Tamil Nadu municipal demo</footer>
+<body class="page-{{ active }}">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/">
+        <span class="seal">CS</span>
+        <span><strong>CivicSense <b>AI</b></strong><small>Petition triage engine</small></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Primary navigation">
+        <a class="nav-item {{ 'active' if active == 'triage' }}" href="/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span>Triage Intake</span>
+        </a>
+        <a class="nav-item {{ 'active' if active == 'register' }}" href="/register">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M9 10v10"/></svg>
+          <span>Petition Register</span>
+        </a>
+        {% if user.role == 'admin' %}
+          <a class="nav-item {{ 'active' if active == 'map' }}" href="/map">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+            <span>Hotspot Map</span>
+          </a>
+          <a class="nav-item {{ 'active' if active == 'evaluation' }}" href="/evaluation">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 3 5-6"/></svg>
+            <span>Evaluation</span>
+          </a>
+          <a class="nav-item {{ 'active' if active == 'wards' }}" href="/settings/wards">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14"/><path d="M5 12h14"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg>
+            <span>Ward Settings</span>
+          </a>
+        {% endif %}
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-account">
+          <span>{{ user.name }}</span>
+          <small>{{ user.role|title }}</small>
+          <button id="logout-button" type="button">Log out</button>
+        </div>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+          <span data-theme-label>Dark theme</span>
+        </button>
+        <div class="engine-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Multilingual NLP Ready</span>
+        </div>
+        <p class="sidebar-note">English · தமிழ் · हिन्दी · తెలుగు<br>Synthetic Tamil Nadu municipal demo</p>
+      </div>
+    </aside>
+
+    <main class="workspace">{% block content %}{% endblock %}</main>
+  </div>
+
   <section class="assistant" aria-label="CivicSense AI assistant">
-    <button id="assistant-toggle" class="assistant-toggle" type="button" aria-expanded="false" aria-controls="assistant-panel">
-      <span aria-hidden="true">✦</span> Ask CivicSense
+    <button id="assistant-toggle" class="assistant-toggle" type="button" aria-label="Ask CivicSense" aria-expanded="false" aria-controls="assistant-panel">
+      <span aria-hidden="true">✦</span><span class="assistant-toggle-label">Ask CivicSense</span>
     </button>
-    <div id="assistant-panel" class="assistant-panel" hidden>
+    <div id="assistant-panel" class="assistant-panel">
       <div class="assistant-heading">
-        <div><strong>CivicSense assistant</strong><small>Read-only · grounded in register data</small></div>
+        <div><strong>CivicSense Assistant</strong><small>Read-only · grounded in SQLite register</small></div>
         <button id="assistant-close" class="assistant-close" type="button" aria-label="Close assistant">×</button>
       </div>
+      <div class="assistant-chips">
+        <button type="button" class="assistant-chip" data-ask="How many total petitions?">Total count</button>
+        <button type="button" class="assistant-chip" data-ask="How many high priority petitions?">High priority</button>
+        <button type="button" class="assistant-chip" data-ask="How many pending water petitions?">Water pending</button>
+        <button type="button" class="assistant-chip" data-ask="Status of CS-0001">Lookup CS-0001</button>
+      </div>
       <div id="assistant-messages" class="assistant-messages" aria-live="polite">
-        <p class="assistant-message assistant-response">Ask about petition counts, departments, statuses, priority, or a complaint ID such as CS-0001.</p>
+        <p class="assistant-message assistant-response">Ask about petition totals, departments, statuses, priority counts, or a complaint ID like CS-0001.</p>
       </div>
       <form id="assistant-form" class="assistant-form">
         <label class="sr-only" for="assistant-input">Ask a question</label>
         <input id="assistant-input" name="message" maxlength="1000" autocomplete="off" placeholder="Ask about the petition register…" required>
         <button type="submit" aria-label="Send message">Send</button>
       </form>
-      <p id="assistant-mode" class="assistant-mode">Uses AI when configured; falls back to local register data.</p>
+      <p id="assistant-mode" class="assistant-mode">Uses configured AI when available; falls back to local register data.</p>
     </div>
   </section>
+
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="/static/app.js"></script>
 </body>

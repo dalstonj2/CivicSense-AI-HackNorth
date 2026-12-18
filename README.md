@@ -112,7 +112,7 @@ The administrative dashboard provides:
 
 ### 4.6 Geographic Complaint Hotspots
 
-An interactive map displays complaint concentrations across selected Chennai wards.
+An interactive map displays complaint concentrations across configured Chennai wards, including complaint totals, high-priority counts and pending counts.
 
 This helps officials identify areas experiencing repeated civic problems.
 
@@ -126,6 +126,18 @@ For example:
 - What is the status of a particular complaint?
 
 The assistant uses available project data and is designed for read-only queries.
+
+### 4.8 Accounts and Roles
+
+Users can register, sign in and sign out. Admin registration is protected by the server-side `CIVICSENSE_ADMIN_REGISTRATION_KEY`; admins can manage petition statuses and access administrative pages.
+
+### 4.9 Ward Settings
+
+Admins can add wards with map coordinates and remove unused wards. A ward cannot be removed while petitions reference it, and at least one ward must remain active.
+
+### 4.10 Themes and Assistant Panel
+
+Choose a light or dark theme from the sidebar. The compact assistant expands on hover or keyboard focus to keep the petition view clear.
 
 ---
 
@@ -299,10 +311,12 @@ CivicSense-AI/
 │
 ├── templates/
 │   ├── base.html
+│   ├── auth.html
 │   ├── index.html
 │   ├── register.html
 │   ├── map.html
-│   └── evaluation.html
+│   ├── evaluation.html
+│   └── wards.html
 │
 ├── static/
 │   ├── app.js
@@ -346,6 +360,12 @@ python -m pip install -r requirements.txt
 
 ### Step 4: Start the Application
 
+Admin registration is optional. To enable it, set a private key in the server environment before starting the application. Do not commit the key to source control:
+
+```powershell
+$env:CIVICSENSE_ADMIN_REGISTRATION_KEY = "<your-long-random-key>"
+```
+
 ```powershell
 python -m uvicorn app:app --host 127.0.0.1 --port 8000
 ```
@@ -368,6 +388,12 @@ The backend provides REST APIs for application functionality.
 | GET | `/register` | Open the complaint register |
 | GET | `/map` | Open the hotspot map |
 | GET | `/evaluation` | Open model evaluation |
+| GET | `/settings/wards` | Open admin ward settings |
+| GET | `/login`, `/signup` | Open sign-in and account registration |
+| POST | `/api/auth/register`, `/api/auth/login`, `/api/auth/logout` | Register, sign in and sign out |
+| GET | `/api/wards` | List configured wards and petition counts |
+| POST | `/api/wards` | Add a ward (admin only) |
+| DELETE | `/api/wards/{ward_code}` | Remove an unused ward (admin only) |
 | POST | `/api/triage` | Analyse a complaint |
 | POST | `/api/petitions` | Save a complaint |
 | GET | `/api/petitions` | Retrieve complaints |

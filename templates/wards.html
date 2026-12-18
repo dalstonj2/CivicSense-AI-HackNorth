@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Ward settings · CivicSense AI{% endblock %}
+{% block content %}
+<header class="page-header">
+  <div class="page-header-left">
+    <p class="eyebrow">Administration · Service Areas</p>
+    <h1>Ward Settings</h1>
+  </div>
+  <p class="intro">Manage active wards used by petition intake and the hotspot map.</p>
+</header>
+
+<div class="ward-settings-shell">
+  <section class="card">
+    <div class="card-header">
+      <p class="eyebrow">Add a Ward</p>
+      <span class="label">Coordinates required for map</span>
+    </div>
+    <form id="ward-form" class="ward-form">
+      <label for="ward-code">Ward code
+        <input id="ward-code" name="code" placeholder="W-179" pattern="W-[0-9]{3}" maxlength="5" required>
+      </label>
+      <label for="ward-name">Ward name
+        <input id="ward-name" name="name" maxlength="80" placeholder="Example: Guindy" required>
+      </label>
+      <label for="ward-lat">Latitude
+        <input id="ward-lat" name="lat" type="number" min="-90" max="90" step="any" placeholder="13.0067" required>
+      </label>
+      <label for="ward-lng">Longitude
+        <input id="ward-lng" name="lng" type="number" min="-180" max="180" step="any" placeholder="80.2206" required>
+      </label>
+      <button class="primary" type="submit">Add Ward</button>
+    </form>
+    <p id="ward-feedback" class="ward-feedback" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="card ward-list-card">
+    <div class="card-header">
+      <p class="eyebrow">Active Wards</p>
+      <span class="label">Wards with petitions cannot be removed</span>
+    </div>
+    <div id="wards-list" class="wards-list" aria-live="polite"></div>
+  </section>
+</div>
+{% endblock %}
